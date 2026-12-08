@@ -58,9 +58,10 @@ function artykuly(tekst) {
 }
 
 // Przez curl, nie fetch: w środowisku zaplanowanego zadania ruch idzie przez proxy, a fetch
-// z Node go nie używa.
+// z Node go nie używa. Bez nagłówka przeglądarki: od grudnia 2026 r. zapora API Sejmu
+// odrzuca "-A Mozilla/5.0" stroną HTML "Request Rejected" (kod 200), a zwykły curl przepuszcza.
 const curl = (url, ...opcje) =>
-  execFileSync("curl", ["-sS", "-f", "--http1.1", "-A", "Mozilla/5.0", "-m", "180", ...opcje, url], {
+  execFileSync("curl", ["-sS", "-f", "--http1.1", "-m", "180", ...opcje, url], {
     maxBuffer: 64 << 20,
   });
 

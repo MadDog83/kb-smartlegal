@@ -4,7 +4,7 @@ tytul: Obawa przed deportacją, gdy żadna decyzja jeszcze nie zapadła
 ustawa:
 artykuly: []
 organ: Straż Graniczna
-zweryfikowano: 2026-09-20
+zweryfikowano: 2026-12-08
 ryzyko: wysokie
 slowa: [boję się deportacji, czy mnie deportują, deportacja, wydalenie z Polski, boję się że mnie wyrzucą, grozi mi deportacja, am I going to be deported, afraid of deportation, deportation risk, will they deport me, боюся депортації, чи депортують мене, депортація, вишлють з Польщі, боюся що вишлють]
 ---
