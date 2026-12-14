@@ -1,44 +1,52 @@
 ---
 id: cukr
 tytul: Karta pobytu CUKR dla obywateli Ukrainy
-ustawa:
-artykuly: []
+ustawa: ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy
+artykuly: [42c, 42d, 42p, 42r, 42t, 42u, 42x]
 organ: wojewoda
 zrodlo: https://www.gov.pl/web/udsc/CUKR-procedura
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [CUKR, karta CUKR, karta pobytu dla Ukraińców, poprzednio posiadacz ochrony czasowej, UKR karta, CUKR card, карта CUKR, карта побуту для українців, карта побиту для українців, виїзд з Польщі з CUKR, leaving Poland with CUKR, wyjazd z Polski z kartą CUKR]
 ---
 
 Pełna nazwa to karta pobytu z adnotacją **„Poprzednio posiadacz ochrony czasowej"**.
-Potwierdza zezwolenie na pobyt czasowy udzielone na szczególnych warunkach, **na 3 lata**.
+Z dniem jej odbioru status UKR staje się **zezwoleniem na pobyt czasowy na 3 lata**
+(ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy, art. 42p ust. 1 i art. 42r ust. 1).
 
-- **Wnioski od 4 maja 2026 r.**
-- **Termin składania: do 4 marca 2027 r.**
-- **Wyłącznie elektronicznie przez portal MOS.** Nie ma ścieżki papierowej.
-- **Warunek stażowy:** nieprzerwany aktywny status UKR przez **co najmniej 365 dni**, przy
-  czym status musi być posiadany zarówno w dniu złożenia wniosku, jak i w dniu wydania karty.
-- **Opłaty: 340 zł** za zezwolenie oraz **100 zł** za samą kartę — dwie odrębne płatności
-  (patrz `oplaty-karta-pobytu`).
+## Warunki (ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy, art. 42c)
 
-Uprawnieni to obywatele Ukrainy i określeni członkowie rodzin, którzy przybyli po
-23 lutego 2022 r. w związku z wojną, oraz dzieci urodzone w Polsce po tej dacie matkom
-ze statusem CUKR.
+Wszystkie naraz:
+
+- status UKR **w dniu 4 czerwca 2025 r.**;
+- status UKR **w dniu złożenia wniosku**;
+- **nieprzerwany status UKR przez co najmniej 365 dni**.
+
+Według UdSC status UKR trzeba mieć także w dniu wydania karty. Kartę dostaje też dziecko
+urodzone w Polsce, którego matka otrzymała kartę CUKR (ustawa o pomocy obywatelom Ukrainy, art. 42d).
+
+## Jak i do kiedy
+
+- **Wnioski od 4 maja 2026 r., wyłącznie elektronicznie przez MOS** — nie ma ścieżki
+  papierowej. Konto zakłada się na nowo, nawet przy koncie w poprzednim MOS.
+- **Opłaty: 340 zł** za zezwolenie oraz **100 zł** za kartę — dwie odrębne płatności na
+  różne konta (patrz `oplaty-karta-pobytu`).
+- **Złóż do 4 marca 2027 r.** Wniosek złożony do tego dnia gwarantuje legalny pobyt do
+  odbioru karty albo do ostatecznej odmowy (ustawa z 12 marca 2022 r. o pomocy obywatelom
+  Ukrainy, art. 42x). Nie nazywaj tej daty jedynym terminem składania — ustawa wymaga
+  przede wszystkim aktywnego statusu UKR w dniu złożenia.
 
 ## Na co uważać
 
-Warunek 365 dni **aktywnego** statusu UKR oznacza, że osoba, której ochrona wygasła po
-drodze — na przykład przez wyjazd ponad 30 dni albo utratę statusu na rzecz NUE — może nie
-spełniać wymogu. Patrz `ukr-ochrona-czasowa` i `ukr-przepisy-przejsciowe`.
-
-Co dzieje się z zezwoleniem potwierdzonym kartą CUKR, gdy jej posiadacz wyjedzie z Polski
-na dłużej — opracowane źródła tego nie mówią. Reguła 30 dni z `ukr-ochrona-czasowa`
-dotyczy statusu UKR, nie karty CUKR: nie przenoś jej na CUKR i nie twierdź, że karta traci
-ważność. Powiedz, że tego nie potwierdzasz, i wskaż gov.pl/UDSC.
-
-Ten plik nie zawiera numerów artykułów, bo procedura opiera się na przepisach szczególnych
-i na informacji urzędowej, nie na jednym przepisie ustawy o cudzoziemcach. Nie przypisuj
-tych danych do żadnego artykułu.
-
-Termin 4 marca 2027 r. jest datą zmienną — przed udzieleniem odpowiedzi bliżej tej daty
-sprawdź gov.pl/UDSC albo portal MOS.
+- Kto stracił status UKR po drodze (wyjazd ponad 30 dni, utrata statusu na rzecz NUE),
+  może nie spełniać warunku 365 dni — patrz `ukr-ochrona-czasowa`
+  i `ukr-przepisy-przejsciowe`.
+- **Kartę trzeba odebrać w ciągu 60 dni** od informacji z urzędu; potem zostaje
+  unieważniona, a opłaty przepadają (ustawa o pomocy obywatelom Ukrainy, art. 42r ust. 2).
+- Każdą zmianę miejsca pobytu zgłasza się wojewodzie w **15 dni roboczych** (ustawa o pomocy
+  obywatelom Ukrainy, art. 42u ust. 1).
+- Wyjazd z Polski na **co najmniej 6 miesięcy** jest podstawą cofnięcia zezwolenia przez
+  wojewodę (ustawa o pomocy obywatelom Ukrainy, art. 42t ust. 1 pkt 3). Reguła 30 dni dotyczy statusu UKR, nie
+  karty CUKR — nie mieszaj ich.
+- Po odbiorze karty znikają świadczenia związane ze statusem UKR, w tym bezpłatne
+  zakwaterowanie w ośrodkach zbiorowych (informacja UdSC).

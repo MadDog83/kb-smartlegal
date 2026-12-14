@@ -4,7 +4,7 @@ tytul: Zezwolenie na pobyt czasowy i pracę
 ustawa: ustawa o cudzoziemcach
 artykuly: [114]
 organ: wojewoda
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [pobyt i praca, praca, zezwolenie na pracę, pracodawca, work permit, residence and work, робота, дозвіл на роботу, побут і праця, карта побиту на роботу]
 ---

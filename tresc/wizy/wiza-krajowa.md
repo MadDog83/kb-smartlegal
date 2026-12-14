@@ -4,7 +4,7 @@ tytul: Wiza krajowa (typ D) — na co pozwala, jak długo trwa, kiedy odmawiają
 ustawa: ustawa o cudzoziemcach
 artykuly: [59, 60, 65, 74a]
 organ: konsul
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [wiza, wiza krajowa, wiza D, konsulat, ile czeka się na wizę, national visa, visa D, віза, національна віза, консульство]
 ---
@@ -21,8 +21,8 @@ staż, leczenie, dołączenie do obywatela UE oraz tranzyt.
 ## Termin rozpatrzenia
 
 **15 dni** od złożenia wniosku, z możliwością przedłużenia do **30 dni** w uzasadnionych
-okolicznościach, a w szczególnych przypadkach konsultacji o kolejne **5 dni**
-(art. 74a ust. 1–2).
+przypadkach; gdy konsul pyta Szefa Urzędu do Spraw Cudzoziemców o przeszkody — do **5 dni**
+od otrzymania jego informacji (ustawa o cudzoziemcach, art. 74a ust. 1–2).
 
 ## Typowe podstawy odmowy (art. 65 ust. 1, wyliczenie niepełne)
 

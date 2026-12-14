@@ -5,7 +5,7 @@ ustawa: ustawa o obywatelstwie polskim
 artykuly: [30]
 organ: wojewoda
 zrodlo: https://www.gov.pl/web/uw-lodzki/uznanie-za-obywatela-polskiego
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [obywatelstwo, obywatela, uznanie za obywatela, ile kosztuje obywatelstwo, citizenship fee, громадянство, вартість громадянства, скільки коштує громадянство, оплата за громадянство, how much does citizenship cost, opłata za obywatelstwo]
 ---
@@ -25,7 +25,8 @@ na tę starszą liczbę, jest nieaktualna.
 Przy ścieżce małżeńskiej (art. 30 ust. 1 pkt 2 ustawy o obywatelstwie polskim) potrzebne
 są **dwa** warunki naraz:
 
-- co najmniej **2 lata** nieprzerwanego pobytu na podstawie zezwolenia na pobyt stały, oraz
+- co najmniej **2 lata** nieprzerwanego pobytu na podstawie zezwolenia na pobyt stały,
+  zezwolenia rezydenta długoterminowego UE albo prawa stałego pobytu, oraz
 - **co najmniej 3 lata trwania małżeństwa** z obywatelem Polski.
 
 **Nigdy nie podawaj samych 2 lat bez wymogu 3 lat małżeństwa** — osoba w małżeństwie od

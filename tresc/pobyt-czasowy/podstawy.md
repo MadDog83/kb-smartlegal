@@ -4,7 +4,7 @@ tytul: Zezwolenie na pobyt czasowy — na czym polega i kiedy odmawiają
 ustawa: ustawa o cudzoziemcach
 artykuly: [98, 99, 100, 101, 102, 104, 243]
 organ: wojewoda
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [pobyt czasowy, karta pobytu, zezwolenie na pobyt, temporary residence, residence permit, тимчасове перебування, карта побуту, карта побиту]
 ---
@@ -18,18 +18,21 @@ Decyzję wydaje **wojewoda** właściwy ze względu na miejsce pobytu (art. 104)
 
 ## Kiedy odmówią wszczęcia postępowania (art. 99 ust. 1)
 
-Między innymi gdy cudzoziemiec ma już pobyt stały albo rezydenta UE, **przebywa w Polsce
-nielegalnie**, przebywa za granicą, czeka na rozstrzygnięcie w sprawie ochrony
-międzynarodowej, odbywa karę lub jest zatrzymany. Wyliczenie w ustawie jest wyczerpujące.
+Między innymi gdy cudzoziemiec ma już pobyt stały albo rezydenta UE, przebywa za granicą,
+ubiega się o ochronę międzynarodową, odbywa karę lub jest zatrzymany, albo nie minął
+jeszcze termin dobrowolnego wyjazdu z decyzji o powrocie. Wyliczenie w ustawie jest wyczerpujące
+i **nielegalnego pobytu w nim nie ma** — ta przesłanka jest w art. 100 ustawy o cudzoziemcach.
 
 ## Kiedy odmówią udzielenia zezwolenia (art. 100 ust. 1)
 
 Gdy nie spełniono wymogów celu pobytu, jest wpis w wykazie osób niepożądanych lub w SIS,
 udzielenie byłoby sprzeczne z obronnością albo bezpieczeństwem państwa, podano nieprawdziwe
 dane, są zaległości podatkowe, nie zwrócono kosztów wcześniejszego wydalenia — albo
-**wnioskodawca przebywa nielegalnie**.
+**wniosek złożono podczas nielegalnego pobytu lub wnioskodawca przebywa nielegalnie**
+(ustawa o cudzoziemcach, art. 100 ust. 1 pkt 9).
 
-Obie te przesłanki oznaczają razem, że **nielegalny pobyt zamyka drogę do zezwolenia**.
+Dlatego **nielegalny pobyt zamyka drogę do zezwolenia**: wniosek zostanie przyjęty,
+ale skończy się odmową.
 Szczegóły i co wtedy robić: `nielegalny-pobyt`.
 
 ## Cofnięcie i wygaśnięcie

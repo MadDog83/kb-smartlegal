@@ -4,7 +4,7 @@ tytul: Nowe kategorie danych wymagane we wnioskach (reforma 2025/2026)
 ustawa: ustawa o cudzoziemcach
 artykuly: [3, 13, 108]
 organ: wojewoda
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [nowe wymagania, co się zmieniło, zmiany w przepisach, nowe dane, wzór podpisu, what changed, new requirements, зміни в законі, нові вимоги]
 ---
@@ -23,10 +23,9 @@ obywatelem, a przy niemożności ustalenia obywatelstwa lub bezpaństwowości: p
 zamieszkania (nowy art. 3 pkt 5d). Rozszerzono wykaz danych o dokumencie tożsamości
 i o dokumencie uprawniającym do pobytu (nowe pkt 17a i 17b).
 
-Osobno: potwierdzeniem złożenia wniosku ma być **elektroniczne zaświadczenie** wydawane
-przez MOS, zamiast stempla w paszporcie, i nie podlega ono opłacie skarbowej (nowa redakcja
-art. 108).
+Osobno: potwierdzeniem złożenia wniosku jest **zaświadczenie** doręczane przez MOS zamiast
+stempla w paszporcie, wolne od opłaty skarbowej (ustawa o cudzoziemcach, art. 108 ust. 1
+pkt 1, ust. 5 i 6).
 
-**Zanim powiesz, że którakolwiek z tych zmian już obowiązuje — sprawdź
-`wejscie-w-zycie-nowelizacji`.** Większość z nich wchodzi w życie dopiero w dniu
-wskazanym odrębnym komunikatem.
+**Te zmiany obowiązują od 27 kwietnia 2026 r.** (komunikat M.P. z 2026 r. poz. 370) —
+patrz `wejscie-w-zycie-nowelizacji`.

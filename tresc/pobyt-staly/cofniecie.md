@@ -4,7 +4,7 @@ tytul: Kiedy można cofnąć pobyt stały i kiedy wygasa
 ustawa: ustawa o cudzoziemcach
 artykuly: [199, 200]
 organ: wojewoda
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [cofnięcie pobytu stałego, utrata pobytu stałego, wyjazd z Polski, rozwód, revoke permanent residence, скасування постійного перебування, виїзд з Польщі]
 ---

@@ -4,7 +4,7 @@ tytul: Pobyt czasowy w celu połączenia się z rodziną
 ustawa: ustawa o cudzoziemcach
 artykuly: [159, 166b]
 organ: wojewoda
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [połączenie z rodziną, rodzina, małżonek, dzieci, sprowadzenie rodziny, family reunification, spouse, возз'єднання сім'ї, сім'я, чоловік, дружина]
 ---

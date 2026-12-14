@@ -4,7 +4,7 @@ tytul: PESEL ze statusem UKR
 ustawa: ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP
 artykuly: [110a, 110b]
 organ: organ gminy
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [PESEL, PESEL UKR, numer PESEL, nadanie PESEL, gmina, ПЕСЕЛЬ, PESEL УКР, номер PESEL, орган гміни]
 ---

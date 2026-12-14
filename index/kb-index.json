@@ -1,5 +1,5 @@
 {
- "zbudowano": "2026-12-08",
+ "zbudowano": "2026-12-14",
  "liczbaWpisow": 48,
  "artykulyUstaw": {
   "3": [
@@ -75,6 +75,9 @@
    "ustawa o cudzoziemcach"
   ],
   "114": [
+   "ustawa o cudzoziemcach"
+  ],
+  "120": [
    "ustawa o cudzoziemcach"
   ],
   "121": [
@@ -173,6 +176,9 @@
   "296": [
    "ustawa o cudzoziemcach"
   ],
+  "297": [
+   "ustawa o cudzoziemcach"
+  ],
   "299": [
    "ustawa o cudzoziemcach"
   ],
@@ -192,6 +198,9 @@
    "ustawa o cudzoziemcach"
   ],
   "321": [
+   "ustawa o cudzoziemcach"
+  ],
+  "351": [
    "ustawa o cudzoziemcach"
   ],
   "394": [
@@ -224,14 +233,62 @@
   "112a": [
    "ustawa o cudzoziemcach"
   ],
+  "120a": [
+   "ustawa o cudzoziemcach"
+  ],
   "5a": [
    "ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom"
+  ],
+  "106b": [
+   "ustawa o cudzoziemcach"
+  ],
+  "106c": [
+   "ustawa o cudzoziemcach"
+  ],
+  "106d": [
+   "ustawa o cudzoziemcach"
+  ],
+  "106k": [
+   "ustawa o cudzoziemcach"
+  ],
+  "106l": [
+   "ustawa o cudzoziemcach"
+  ],
+  "203c": [
+   "ustawa o cudzoziemcach"
+  ],
+  "219c": [
+   "ustawa o cudzoziemcach"
   ],
   "225a": [
    "ustawa o cudzoziemcach"
   ],
   "225b": [
    "ustawa o cudzoziemcach"
+  ],
+  "225c": [
+   "ustawa o cudzoziemcach"
+  ],
+  "42c": [
+   "ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy"
+  ],
+  "42d": [
+   "ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy"
+  ],
+  "42p": [
+   "ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy"
+  ],
+  "42r": [
+   "ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy"
+  ],
+  "42t": [
+   "ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy"
+  ],
+  "42u": [
+   "ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy"
+  ],
+  "42x": [
+   "ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy"
   ],
   "109b": [
    "ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP"
@@ -293,7 +350,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": "https://bip.lubuskie.uw.gov.pl/sprawy_obywatelskie/Uznanie_za_obywatela_polskiego",
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "znajomość języka polskiego",
@@ -308,8 +365,8 @@
     "іспит з польської"
    ],
    "sciezka": "tresc/obywatelstwo/jezyk-polski.md",
-   "bajty": 1143,
-   "tresc": "Przy **uznaniu za obywatela polskiego** wymagane jest urzędowo potwierdzone poświadczenie\nznajomości języka polskiego na poziomie **co najmniej B1**.\n\nWystarcza jedno z trzech:\n\n- **urzędowy certyfikat** znajomości języka polskiego (egzamin państwowy),\n- **świadectwo ukończenia szkoły w Polsce**,\n- **świadectwo ukończenia szkoły za granicą z wykładowym językiem polskim**.\n\nZwykłe zaświadczenie z kursu językowego nie wystarcza — poświadczenie musi być urzędowe.\n\n**Zwolnieni** są małoletni ubiegający się na podstawie art. 30 ust. 1 pkt 4–5 ustawy\no obywatelstwie polskim, czyli dzieci, których rodzic jest obywatelem Polski albo odzyskał\nobywatelstwo.\n\n## Dwa różne B1, których nie wolno mylić\n\nPoziom B1 pojawia się też przy **zezwoleniu na pobyt rezydenta długoterminowego UE** —\nto jednak inna ustawa, inne postępowanie i inny organ rozstrzygający o dokumencie.\nPatrz `rezydent-ue-warunki`. Jeśli pytanie dotyczy karty pobytu, a nie obywatelstwa,\nodpowiadaj z tamtego pliku.\n\n**Przy nadaniu obywatelstwa przez Prezydenta wymogu językowego nie ma w ogóle** —\npatrz `nadanie-obywatelstwa`."
+   "bajty": 1350,
+   "tresc": "Przy **uznaniu za obywatela polskiego** wymagane jest urzędowo potwierdzone poświadczenie\nznajomości języka polskiego na poziomie **co najmniej B1**.\n\nWystarcza jedno z trzech:\n\n- **urzędowy certyfikat** znajomości języka polskiego (egzamin państwowy),\n- **świadectwo ukończenia szkoły w Polsce**,\n- **świadectwo ukończenia szkoły za granicą z wykładowym językiem polskim**.\n\nZwykłe zaświadczenie z kursu językowego nie wystarcza — poświadczenie musi być urzędowe.\n**Świadectwo szkoły policealnej też nie wystarcza** (ustawa o obywatelstwie polskim,\nart. 30 ust. 2a); przejściowe wyjątki dla takich świadectw dotyczyły tylko spraw wszczętych\ndo 30 czerwca 2026 r.\n\n**Zwolnieni** są małoletni ubiegający się na podstawie art. 30 ust. 1 pkt 4–5 ustawy\no obywatelstwie polskim, czyli dzieci, których rodzic jest obywatelem Polski albo odzyskał\nobywatelstwo.\n\n## Dwa różne B1, których nie wolno mylić\n\nPoziom B1 pojawia się też przy **zezwoleniu na pobyt rezydenta długoterminowego UE** —\nto jednak inna ustawa, inne postępowanie i inny organ rozstrzygający o dokumencie.\nPatrz `rezydent-ue-warunki`. Jeśli pytanie dotyczy karty pobytu, a nie obywatelstwa,\nodpowiadaj z tamtego pliku.\n\n**Przy nadaniu obywatelstwa przez Prezydenta wymogu językowego nie ma w ogóle** —\npatrz `nadanie-obywatelstwa`."
   },
   {
    "id": "nadanie-obywatelstwa",
@@ -320,7 +377,7 @@
    "wyklucza": [],
    "organ": "Prezydent RP",
    "zrodlo": "https://www.gov.pl/web/uw-pomorski/nadanie-obywatelstwa-polskiego-przez-prezydenta-rp",
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "nadanie obywatelstwa",
@@ -332,8 +389,8 @@
     "Президент"
    ],
    "sciezka": "tresc/obywatelstwo/nadanie-prezydent.md",
-   "bajty": 1421,
-   "tresc": "Druga droga do obywatelstwa i **rządzi się zupełnie inną logiką** niż uznanie przez\nwojewodę. To nie jest postępowanie, w którym spełnienie warunków daje prawo do decyzji.\n\n- **Prezydent może nadać obywatelstwo każdemu cudzoziemcowi**, który złoży wniosek. Nie ma\n  ustawowych przesłanek, progów pobytu ani wymogu językowego.\n- **Nie stosuje się Kodeksu postępowania administracyjnego.** Prezydenta nie wiążą żadne\n  terminy — sprawa może trwać dowolnie długo.\n- **Postanowienie nie wymaga uzasadnienia.**\n- **Nie przysługuje odwołanie.** Postanowienia Prezydenta są ostateczne i nie podlegają\n  zaskarżeniu. Można natomiast złożyć wniosek ponownie w przyszłości.\n\n## Gdzie się składa\n\nOsoby mieszkające w Polsce — **za pośrednictwem wojewody** właściwego ze względu na miejsce\nzamieszkania. Osoby za granicą — za pośrednictwem **konsula**. Wniosek pisze się\nwłasnoręcznie po polsku, z uzasadnieniem prośby.\n\nObywatelstwo nadane rodzicom obejmuje ich małoletnie dzieci; przy dziecku od 16 lat\npotrzebna jest jego pisemna zgoda.\n\n## Opłata\n\n**1669 zł** opłaty skarbowej w urzędzie wojewódzkim, **450 euro** u konsula. To są dwie\nróżne kwoty za tę samą sprawę i zależą wyłącznie od miejsca złożenia wniosku.\n\nNie myl tego z opłatą **1000 zł** za uznanie za obywatela przez wojewodę — to inna droga\ni inna kwota. Patrz `oplaty-obywatelstwo`."
+   "bajty": 1571,
+   "tresc": "Druga droga do obywatelstwa i **rządzi się zupełnie inną logiką** niż uznanie przez\nwojewodę. To nie jest postępowanie, w którym spełnienie warunków daje prawo do decyzji.\n\n- **Prezydent może nadać obywatelstwo każdemu cudzoziemcowi**, który złoży wniosek. Nie ma\n  ustawowych przesłanek, progów pobytu ani wymogu językowego.\n- **Nie stosuje się Kodeksu postępowania administracyjnego** (poza przepisami\n  o doręczeniach). Prezydenta nie wiążą żadne terminy — sprawa może trwać dowolnie długo.\n- **Postanowienie nie wymaga uzasadnienia.**\n- **Nie przysługuje odwołanie.** Postanowienia Prezydenta są ostateczne i nie podlegają\n  zaskarżeniu. Można natomiast złożyć wniosek ponownie w przyszłości.\n\n## Gdzie się składa\n\nOsoby mieszkające w Polsce — **za pośrednictwem wojewody** właściwego ze względu na miejsce\nzamieszkania. Osoby za granicą oraz przebywające w Polsce na wizie lub w ruchu bezwizowym —\nza pośrednictwem **konsula**. Wniosek składa się na **urzędowym formularzu**, czytelnie\ni po polsku; kopie dokumentów poświadcza notariusz albo konsul.\n\nObywatelstwo nadane rodzicom obejmuje ich małoletnie dzieci; przy dziecku od 16 lat\npotrzebna jest jego pisemna zgoda.\n\n## Opłata\n\n**1669 zł** opłaty skarbowej w urzędzie wojewódzkim, **450 euro** u konsula. To są dwie\nróżne kwoty za tę samą sprawę i zależą wyłącznie od miejsca złożenia wniosku.\n\nNie myl tego z opłatą **1000 zł** za uznanie za obywatela przez wojewodę — to inna droga\ni inna kwota. Patrz `oplaty-obywatelstwo`."
   },
   {
    "id": "procedura-obywatelstwo",
@@ -614,7 +671,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": "https://www.gov.pl/web/uw-lodzki/uznanie-za-obywatela-polskiego",
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "obywatelstwo",
@@ -630,8 +687,8 @@
     "opłata za obywatelstwo"
    ],
    "sciezka": "tresc/oplaty/obywatelstwo.md",
-   "bajty": 1519,
-   "tresc": "- **Uznanie za obywatela polskiego** decyzją **wojewody** — opłata skarbowa **1000 zł**.\n  Zwolnieni są małoletni ubiegający się na podstawie art. 30 ust. 1 pkt 4–5 ustawy\n  o obywatelstwie polskim.\n- **Nadanie obywatelstwa przez Prezydenta RP** — **1669 zł** opłaty skarbowej w urzędzie\n  wojewódzkim albo **450 euro** u konsula. Kwota zależy wyłącznie od miejsca złożenia\n  wniosku. Szczegóły drogi prezydenckiej: `nadanie-obywatelstwa`.\n\nKwota 1000 zł jest stawką po podwyżce. Wcześniej wynosiła 219 zł — jeżeli gdzieś natrafisz\nna tę starszą liczbę, jest nieaktualna.\n\n## Warunek, o którym łatwo zapomnieć\n\nPrzy ścieżce małżeńskiej (art. 30 ust. 1 pkt 2 ustawy o obywatelstwie polskim) potrzebne\nsą **dwa** warunki naraz:\n\n- co najmniej **2 lata** nieprzerwanego pobytu na podstawie zezwolenia na pobyt stały, oraz\n- **co najmniej 3 lata trwania małżeństwa** z obywatelem Polski.\n\n**Nigdy nie podawaj samych 2 lat bez wymogu 3 lat małżeństwa** — osoba w małżeństwie od\nroku mogłaby z takiej odpowiedzi wywnioskować, że już się kwalifikuje.\n\nNie myl obu kwot: **1000 zł** to uznanie przez wojewodę, **1669 zł** to nadanie przez\nPrezydenta. To dwie różne drogi, nie dwa warianty tej samej.\n\n## Zakres tego pliku\n\nTen plik odpowiada wyłącznie na pytanie o koszt. Warunki, wymóg językowy, termin i ścieżka\nodwoławcza mają własne pliki: `uznanie-za-obywatela`, `jezyk-polski-obywatelstwo`,\n`procedura-obywatelstwo` oraz `nadanie-obywatelstwa`."
+   "bajty": 1591,
+   "tresc": "- **Uznanie za obywatela polskiego** decyzją **wojewody** — opłata skarbowa **1000 zł**.\n  Zwolnieni są małoletni ubiegający się na podstawie art. 30 ust. 1 pkt 4–5 ustawy\n  o obywatelstwie polskim.\n- **Nadanie obywatelstwa przez Prezydenta RP** — **1669 zł** opłaty skarbowej w urzędzie\n  wojewódzkim albo **450 euro** u konsula. Kwota zależy wyłącznie od miejsca złożenia\n  wniosku. Szczegóły drogi prezydenckiej: `nadanie-obywatelstwa`.\n\nKwota 1000 zł jest stawką po podwyżce. Wcześniej wynosiła 219 zł — jeżeli gdzieś natrafisz\nna tę starszą liczbę, jest nieaktualna.\n\n## Warunek, o którym łatwo zapomnieć\n\nPrzy ścieżce małżeńskiej (art. 30 ust. 1 pkt 2 ustawy o obywatelstwie polskim) potrzebne\nsą **dwa** warunki naraz:\n\n- co najmniej **2 lata** nieprzerwanego pobytu na podstawie zezwolenia na pobyt stały,\n  zezwolenia rezydenta długoterminowego UE albo prawa stałego pobytu, oraz\n- **co najmniej 3 lata trwania małżeństwa** z obywatelem Polski.\n\n**Nigdy nie podawaj samych 2 lat bez wymogu 3 lat małżeństwa** — osoba w małżeństwie od\nroku mogłaby z takiej odpowiedzi wywnioskować, że już się kwalifikuje.\n\nNie myl obu kwot: **1000 zł** to uznanie przez wojewodę, **1669 zł** to nadanie przez\nPrezydenta. To dwie różne drogi, nie dwa warianty tej samej.\n\n## Zakres tego pliku\n\nTen plik odpowiada wyłącznie na pytanie o koszt. Warunki, wymóg językowy, termin i ścieżka\nodwoławcza mają własne pliki: `uznanie-za-obywatela`, `jezyk-polski-obywatelstwo`,\n`procedura-obywatelstwo` oraz `nadanie-obywatelstwa`."
   },
   {
    "id": "blue-card",
@@ -644,7 +701,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "Blue Card",
@@ -656,8 +713,8 @@
     "висока кваліфікація"
    ],
    "sciezka": "tresc/pobyt-czasowy/blue-card.md",
-   "bajty": 854,
-   "tresc": "Zezwolenie na pobyt czasowy w celu wykonywania pracy w zawodzie wymagającym wysokich\nkwalifikacji (ustawa o cudzoziemcach, art. 127 i następne). Udzielane przy spełnieniu\nmiędzy innymi tych warunków:\n\n- umowa o pracę albo umowa cywilnoprawna na okres **co najmniej 6 miesięcy**;\n- **kwalifikacje formalne** w przypadku zawodów regulowanych albo **wyższe kwalifikacje\n  zawodowe** w przypadku nieregulowanych;\n- ubezpieczenie zdrowotne.\n\nPosiadaczy Blue Card i ich rodzin dotyczy łagodniejsza reguła przy statusie rezydenta\ndługoterminowego UE: dopuszczalny okres pobytu poza UE wynosi 24 miesiące zamiast 12 —\npatrz `rezydent-ue-warunki`.\n\nOpracowane źródła opisują tę kategorię na poziomie ogólnym. Progów wynagrodzenia ani listy\nzałączników tu nie ma — nie podawaj ich z pamięci, sprawdź na stronie urzędu wojewódzkiego."
+   "bajty": 1085,
+   "tresc": "Zezwolenie na pobyt czasowy w celu wykonywania pracy w zawodzie wymagającym wysokich\nkwalifikacji (ustawa o cudzoziemcach, art. 127 i następne). Udzielane przy spełnieniu\nmiędzy innymi tych warunków:\n\n- umowa o pracę albo umowa cywilnoprawna na okres **co najmniej 6 miesięcy**;\n- **kwalifikacje formalne** w przypadku zawodów regulowanych albo **wyższe kwalifikacje\n  zawodowe** w przypadku nieregulowanych;\n- ubezpieczenie zdrowotne;\n- roczne wynagrodzenie brutto z umowy **nie niższe niż 150% przeciętnego wynagrodzenia**\n  w gospodarce narodowej z roku poprzedzającego wniosek (ustawa o cudzoziemcach, art. 127\n  pkt 3).\n\nPosiadaczy Blue Card i ich rodzin dotyczy łagodniejsza reguła przy statusie rezydenta\ndługoterminowego UE: dopuszczalny okres pobytu poza UE wynosi 24 miesiące zamiast 12 —\npatrz `rezydent-ue-warunki`.\n\nOpracowane źródła opisują tę kategorię na poziomie ogólnym. Kwoty przeciętnego\nwynagrodzenia (ogłasza ją Prezes GUS) ani listy załączników tu nie ma — nie podawaj ich\nz pamięci, sprawdź na stronie urzędu wojewódzkiego."
   },
   {
    "id": "pobyt-czasowy-i-praca",
@@ -670,7 +727,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "pobyt i praca",
@@ -705,7 +762,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "pobyt czasowy",
@@ -718,8 +775,8 @@
     "карта побиту"
    ],
    "sciezka": "tresc/pobyt-czasowy/podstawy.md",
-   "bajty": 1655,
-   "tresc": "Zezwolenia udziela się na okres niezbędny do celu pobytu, ale **nie dłużej niż 3 lata**\njedną decyzją (ustawa o cudzoziemcach, art. 98 ust. 2). Karta pobytu jest ważna tyle, ile\nsamo zezwolenie (art. 243 ust. 1 pkt 1). Cel pobytu musi uzasadniać pobyt dłuższy niż\n3 miesiące (art. 98 ust. 1).\n\nDecyzję wydaje **wojewoda** właściwy ze względu na miejsce pobytu (art. 104).\n\n## Kiedy odmówią wszczęcia postępowania (art. 99 ust. 1)\n\nMiędzy innymi gdy cudzoziemiec ma już pobyt stały albo rezydenta UE, **przebywa w Polsce\nnielegalnie**, przebywa za granicą, czeka na rozstrzygnięcie w sprawie ochrony\nmiędzynarodowej, odbywa karę lub jest zatrzymany. Wyliczenie w ustawie jest wyczerpujące.\n\n## Kiedy odmówią udzielenia zezwolenia (art. 100 ust. 1)\n\nGdy nie spełniono wymogów celu pobytu, jest wpis w wykazie osób niepożądanych lub w SIS,\nudzielenie byłoby sprzeczne z obronnością albo bezpieczeństwem państwa, podano nieprawdziwe\ndane, są zaległości podatkowe, nie zwrócono kosztów wcześniejszego wydalenia — albo\n**wnioskodawca przebywa nielegalnie**.\n\nObie te przesłanki oznaczają razem, że **nielegalny pobyt zamyka drogę do zezwolenia**.\nSzczegóły i co wtedy robić: `nielegalny-pobyt`.\n\n## Cofnięcie i wygaśnięcie\n\nZezwolenie **cofa się** (art. 101), gdy ustał cel pobytu, gdy przestano spełniać wymogi\nalbo gdy zaszła jedna z przesłanek odmowy z art. 100 ust. 1 pkt 2 oraz 4–8.\n\nZezwolenie **wygasa z mocy prawa** (art. 102) z dniem uzyskania kolejnego zezwolenia na\npobyt czasowy lub stały, zezwolenia rezydenta UE albo obywatelstwa polskiego. Nie trzeba\nw tym celu żadnej decyzji."
+   "bajty": 1890,
+   "tresc": "Zezwolenia udziela się na okres niezbędny do celu pobytu, ale **nie dłużej niż 3 lata**\njedną decyzją (ustawa o cudzoziemcach, art. 98 ust. 2). Karta pobytu jest ważna tyle, ile\nsamo zezwolenie (art. 243 ust. 1 pkt 1). Cel pobytu musi uzasadniać pobyt dłuższy niż\n3 miesiące (art. 98 ust. 1).\n\nDecyzję wydaje **wojewoda** właściwy ze względu na miejsce pobytu (art. 104).\n\n## Kiedy odmówią wszczęcia postępowania (art. 99 ust. 1)\n\nMiędzy innymi gdy cudzoziemiec ma już pobyt stały albo rezydenta UE, przebywa za granicą,\nubiega się o ochronę międzynarodową, odbywa karę lub jest zatrzymany, albo nie minął\njeszcze termin dobrowolnego wyjazdu z decyzji o powrocie. Wyliczenie w ustawie jest wyczerpujące\ni **nielegalnego pobytu w nim nie ma** — ta przesłanka jest w art. 100 ustawy o cudzoziemcach.\n\n## Kiedy odmówią udzielenia zezwolenia (art. 100 ust. 1)\n\nGdy nie spełniono wymogów celu pobytu, jest wpis w wykazie osób niepożądanych lub w SIS,\nudzielenie byłoby sprzeczne z obronnością albo bezpieczeństwem państwa, podano nieprawdziwe\ndane, są zaległości podatkowe, nie zwrócono kosztów wcześniejszego wydalenia — albo\n**wniosek złożono podczas nielegalnego pobytu lub wnioskodawca przebywa nielegalnie**\n(ustawa o cudzoziemcach, art. 100 ust. 1 pkt 9).\n\nDlatego **nielegalny pobyt zamyka drogę do zezwolenia**: wniosek zostanie przyjęty,\nale skończy się odmową.\nSzczegóły i co wtedy robić: `nielegalny-pobyt`.\n\n## Cofnięcie i wygaśnięcie\n\nZezwolenie **cofa się** (art. 101), gdy ustał cel pobytu, gdy przestano spełniać wymogi\nalbo gdy zaszła jedna z przesłanek odmowy z art. 100 ust. 1 pkt 2 oraz 4–8.\n\nZezwolenie **wygasa z mocy prawa** (art. 102) z dniem uzyskania kolejnego zezwolenia na\npobyt czasowy lub stały, zezwolenia rezydenta UE albo obywatelstwa polskiego. Nie trzeba\nw tym celu żadnej decyzji."
   },
   {
    "id": "pozostale-kategorie",
@@ -734,7 +791,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "przeniesienie wewnątrzkorporacyjne",
@@ -765,7 +822,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "praca sezonowa",
@@ -778,8 +835,8 @@
     "сезон"
    ],
    "sciezka": "tresc/pobyt-czasowy/praca-sezonowa.md",
-   "bajty": 812,
-   "tresc": "Zezwolenia udziela się osobie, która wjechała na podstawie wizy wydanej w celu pracy\nsezonowej albo w ruchu bezwizowym, pod warunkiem posiadania **zezwolenia na pracę sezonową**\nważnego dłużej niż okres pobytu na podstawie wizy, stabilnego dochodu oraz ubezpieczenia\nzdrowotnego (ustawa o cudzoziemcach, art. 185a ust. 1).\n\nZwróć uwagę na konstrukcję: zezwolenie na **pracę** sezonową jest warunkiem wstępnym, a nie\nskutkiem tego zezwolenia na **pobyt**. To dwie różne decyzje i mylenie ich prowadzi do\nbłędnych odpowiedzi o kolejności czynności.\n\nOpracowane źródła nie zawierają szczegółów procedury wydawania samego zezwolenia na pracę\nsezonową — reguluje ją odrębne ustawodawstwo o powierzaniu pracy cudzoziemcom. Jeżeli\npytanie dotyczy tamtej procedury, powiedz to wprost."
+   "bajty": 841,
+   "tresc": "Zezwolenia udziela się osobie, która wjechała na podstawie wizy wydanej w celu pracy\nsezonowej albo w ruchu bezwizowym, pod warunkiem posiadania **zezwolenia na pracę sezonową**\nważnego dłużej niż okres pobytu na podstawie wizy, stabilnego dochodu, ubezpieczenia\nzdrowotnego oraz zapewnionego zakwaterowania (ustawa o cudzoziemcach, art. 185a ust. 1).\n\nZwróć uwagę na konstrukcję: zezwolenie na **pracę** sezonową jest warunkiem wstępnym, a nie\nskutkiem tego zezwolenia na **pobyt**. To dwie różne decyzje i mylenie ich prowadzi do\nbłędnych odpowiedzi o kolejności czynności.\n\nOpracowane źródła nie zawierają szczegółów procedury wydawania samego zezwolenia na pracę\nsezonową — reguluje ją odrębne ustawodawstwo o powierzaniu pracy cudzoziemcom. Jeżeli\npytanie dotyczy tamtej procedury, powiedz to wprost."
   },
   {
    "id": "praca-studenta",
@@ -829,7 +886,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "połączenie z rodziną",
@@ -860,7 +917,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "studia",
@@ -987,13 +1044,16 @@
    "ustawa": "ustawa o cudzoziemcach",
    "artykuly": [
     "101",
-    "114"
+    "114",
+    "120",
+    "120a",
+    "121"
    ],
    "artykuly_zakazane": [],
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "zmiana pracodawcy",
@@ -1010,8 +1070,8 @@
     "змінити роботодавця"
    ],
    "sciezka": "tresc/pobyt-czasowy/zmiana-pracodawcy.md",
-   "bajty": 1251,
-   "tresc": "Zezwolenie na pobyt czasowy i pracę jest wydane **dla konkretnego pracodawcy i konkretnych\nwarunków** wskazanych we wniosku (ustawa o cudzoziemcach, art. 114). Zmiana pracodawcy nie\njest więc zdarzeniem neutralnym — dotychczasowe zezwolenie było wydane na warunki, które\nprzestały obowiązywać.\n\nCo powiedzieć użytkownikowi:\n\n- Że sama zmiana pracodawcy **nie unieważnia karty automatycznie**, ale powoduje, że\n  przestaje być spełniony warunek, na którym oparto zezwolenie — a to jest przesłanka\n  cofnięcia (patrz `pobyt-czasowy-podstawy`, art. 101).\n- Że trzeba wystąpić do wojewody — nowym wnioskiem albo o zmianę zezwolenia, zależnie od\n  sytuacji.\n- Że **do czasu rozstrzygnięcia nie należy zakładać, że praca u nowego pracodawcy jest\n  legalna**. To najczęstszy błąd w tym temacie.\n\nCzego nie wiemy z opracowanych źródeł: dokładnej procedury zmiany zezwolenia, terminu na\nzgłoszenie zmiany ani listy załączników. Nie odtwarzaj ich z pamięci — skieruj na stronę\nwłaściwego urzędu wojewódzkiego i zaproponuj pomoc osobistą, bo od tego zależy legalność\nzatrudnienia.\n\nGdy pracy nie zmieniasz, tylko ją **tracisz** — terminy zawiadomienia wojewody i okres\nochronny opisuje `utrata-pracy`."
+   "bajty": 1744,
+   "tresc": "Zezwolenie na pobyt czasowy i pracę jest wydane **dla konkretnego pracodawcy i konkretnych\nwarunków** wskazanych we wniosku (ustawa o cudzoziemcach, art. 114). Zmiana pracodawcy nie\njest więc zdarzeniem neutralnym — dotychczasowe zezwolenie było wydane na warunki, które\nprzestały obowiązywać.\n\nCo powiedzieć użytkownikowi:\n\n- Że sama zmiana pracodawcy **nie unieważnia karty automatycznie**, ale powoduje, że\n  przestaje być spełniony warunek, na którym oparto zezwolenie — a to jest przesłanka\n  cofnięcia (patrz `pobyt-czasowy-podstawy`, art. 101).\n- Że zezwolenie można **zmienić w każdym czasie na wniosek** cudzoziemca, gdy ma pracować\n  u innego podmiotu, u innego pracodawcy użytkownika albo na innych warunkach. Rozpatruje\n  go wojewoda właściwy według aktualnego miejsca pobytu, a okres ważności zezwolenia się\n  nie zmienia (ustawa o cudzoziemcach, art. 120 ust. 1 i 3). Ten wniosek składa się\n  **na papierowym formularzu**, nie przez MOS (ustawa o cudzoziemcach, art. 120a ust. 1).\n- Że wniosek o zmianę złożony w ciągu 15 dni roboczych od utraty pracy spełnia też\n  obowiązek zawiadomienia wojewody (ustawa o cudzoziemcach, art. 121 ust. 3).\n- Że **do czasu rozstrzygnięcia nie należy zakładać, że praca u nowego pracodawcy jest\n  legalna**. To najczęstszy błąd w tym temacie.\n\nCzego nie wiemy z opracowanych źródeł: czasu rozpatrzenia wniosku o zmianę ani pełnej\nlisty załączników. Nie odtwarzaj ich z pamięci — skieruj na stronę\nwłaściwego urzędu wojewódzkiego i zaproponuj pomoc osobistą, bo od tego zależy legalność\nzatrudnienia.\n\nGdy pracy nie zmieniasz, tylko ją **tracisz** — terminy zawiadomienia wojewody i okres\nochronny opisuje `utrata-pracy`."
   },
   {
    "id": "pobyt-staly-cofniecie",
@@ -1025,7 +1085,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "cofnięcie pobytu stałego",
@@ -1344,6 +1404,7 @@
    "tytul": "Karta pobytu i pozostałe dokumenty wydawane cudzoziemcom",
    "ustawa": "ustawa o cudzoziemcach",
    "artykuly": [
+    "106b",
     "226",
     "227",
     "236",
@@ -1357,7 +1418,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "karta pobytu",
@@ -1375,8 +1436,8 @@
     "карта побиту"
    ],
    "sciezka": "tresc/procedura/dokumenty-i-karta.md",
-   "bajty": 1620,
-   "tresc": "Ustawa zawiera **zamknięty katalog** dokumentów, jakie mogą być wydane cudzoziemcowi\n(ustawa o cudzoziemcach, art. 226): karta pobytu; polski dokument podróży dla cudzoziemca;\npolski dokument tożsamości cudzoziemca; tymczasowy polski dokument podróży; dokument\n„zgoda na pobyt tolerowany\"; europejski dokument podróży do celów powrotu. Dokument wydany\nosobie nieuprawnionej organ unieważnia decyzją (art. 227).\n\n## Karta pobytu\n\n- Wydawana osobom, którym udzielono pobytu czasowego, stałego, statusu rezydenta UE albo\n  zgody humanitarnej (art. 240).\n- **Potwierdza tożsamość** cudzoziemca i wraz z dokumentem podróży uprawnia do\n  **wielokrotnego przekraczania granicy bez wizy** (art. 242).\n- **Wymiana** następuje przy zmianie danych, zmianie wyglądu, utracie, uszkodzeniu\n  i w kilku innych przypadkach (art. 241).\n- Odciski palców pobiera się obowiązkowo przy wydaniu pierwszej i kolejnej karty oraz przy\n  wymianie (art. 246).\n- Kartę odbiera się **osobiście** (art. 248 ust. 1); za dzieci do 13 lat i osoby całkowicie\n  ubezwłasnowolnione odbiera przedstawiciel ustawowy (art. 248 ust. 2).\n\n## Utrata lub kradzież\n\nPodstawą jest wymiana karty z art. 241. Kolejność czynności, terminy i opłaty opisuje\nosobny temat: `utrata-karty-pobytu`.\n\n## Opłaty i zwolnienia\n\nKwoty: `oplaty-karta-pobytu`. Ustawa wskazuje jedynie **przypadki zwolnienia** — między\ninnymi pierwsza karta dla osoby ze statusem uchodźcy, ochroną uzupełniającą albo zgodą\nhumanitarną, pierwsza karta dla najbliższego członka rodziny repatrianta oraz wady\ntechniczne dokumentu (art. 236 ust. 1)."
+   "bajty": 1870,
+   "tresc": "Ustawa zawiera **zamknięty katalog** dokumentów, jakie mogą być wydane cudzoziemcowi\n(ustawa o cudzoziemcach, art. 226): karta pobytu; polski dokument podróży dla cudzoziemca;\npolski dokument tożsamości cudzoziemca; tymczasowy polski dokument podróży; dokument\n„zgoda na pobyt tolerowany\"; europejski dokument podróży do celów powrotu. Dokument wydany\nosobie nieuprawnionej organ unieważnia decyzją (art. 227).\n\n## Karta pobytu\n\n- Wydawana osobom, którym udzielono pobytu czasowego, stałego, statusu rezydenta UE albo\n  zgody humanitarnej (art. 240).\n- **Potwierdza tożsamość** cudzoziemca i wraz z dokumentem podróży uprawnia do\n  **wielokrotnego przekraczania granicy bez wizy** (art. 242).\n- **Wymiana** następuje przy zmianie danych, zmianie wyglądu, utracie, uszkodzeniu\n  i w kilku innych przypadkach (art. 241).\n- Odciski palców do pierwszej karty pobiera się już w postępowaniu o zezwolenie\n  (ustawa o cudzoziemcach, art. 106b ust. 1), a przy kolejnej karcie i przy wymianie —\n  przy wniosku o kartę (ustawa o cudzoziemcach, art. 246 ust. 1).\n- Kartę odbiera się **osobiście**, chyba że wojewoda odstąpił od wezwania do osobistego\n  stawiennictwa (ustawa o cudzoziemcach, art. 248 ust. 1); za dzieci do 13 lat i osoby\n  całkowicie ubezwłasnowolnione odbiera rodzic, opiekun albo kurator (art. 248 ust. 2\n  ustawy o cudzoziemcach).\n\n## Utrata lub kradzież\n\nPodstawą jest wymiana karty z art. 241. Kolejność czynności, terminy i opłaty opisuje\nosobny temat: `utrata-karty-pobytu`.\n\n## Opłaty i zwolnienia\n\nKwoty: `oplaty-karta-pobytu`. Ustawa wskazuje jedynie **przypadki zwolnienia** — między\ninnymi pierwsza karta dla osoby ze statusem uchodźcy, ochroną uzupełniającą albo zgodą\nhumanitarną, pierwsza karta dla najbliższego członka rodziny repatrianta oraz wady\ntechniczne dokumentu (art. 236 ust. 1)."
   },
   {
    "id": "humanitarny-i-tolerowany",
@@ -1386,13 +1447,14 @@
     "195",
     "226",
     "240",
-    "243"
+    "243",
+    "351"
    ],
    "artykuly_zakazane": [],
    "wyklucza": [],
    "organ": "Straż Graniczna",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "pobyt humanitarny",
@@ -1405,8 +1467,8 @@
     "толероване перебування"
    ],
    "sciezka": "tresc/procedura/humanitarny-i-tolerowany.md",
-   "bajty": 1189,
-   "tresc": "Dwie odrębne instytucje, obie poza zwykłą ścieżką zezwoleń pobytowych.\n\n**Zgoda na pobyt ze względów humanitarnych** — karta pobytu wydawana na **2 lata**\n(ustawa o cudzoziemcach, art. 243 ust. 1 pkt 4); osoby z tą zgodą należą do kręgu\nuprawnionych do karty pobytu (art. 240).\n\n**Zgoda na pobyt tolerowany** — potwierdzana odrębnym dokumentem wymienionym w zamkniętym\nkatalogu dokumentów dla cudzoziemców (art. 226 pkt 5), a nie kartą pobytu.\n\nObie mogą prowadzić do pobytu stałego: nieprzerwany pobyt **5 lat** na podstawie zgody\nhumanitarnej albo **10 lat** na pobycie tolerowanym (art. 195 ust. 1 pkt 6a i 6b) —\npatrz `pobyt-staly-podstawy`.\n\n## Czego tu nie ma\n\nPrzesłanek udzielenia obu zgód, organu właściwego w każdym przypadku ani przebiegu\npostępowania **nie ma w opracowanych źródłach**. Wiadomo tyle, że są one oceniane przez\norgan we własnym postępowaniu, zwykle w związku ze sprawą powrotową — **nie „zamawia się\"\nich wnioskiem o kartę pobytu**.\n\nJeżeli użytkownik pyta o nie w kontekście nielegalnego pobytu, przejdź do\n`nielegalny-pobyt` i skieruj do pomocy prawnej — to nie jest ścieżka do przejścia\nsamodzielnie."
+   "bajty": 1297,
+   "tresc": "Dwie odrębne instytucje, obie poza zwykłą ścieżką zezwoleń pobytowych.\n\n**Zgoda na pobyt ze względów humanitarnych** — karta pobytu wydawana na **2 lata**\n(ustawa o cudzoziemcach, art. 243 ust. 1 pkt 4); osoby z tą zgodą należą do kręgu\nuprawnionych do karty pobytu (art. 240).\n\n**Zgoda na pobyt tolerowany** — potwierdzana odrębnym dokumentem wymienionym w zamkniętym\nkatalogu dokumentów dla cudzoziemców (art. 226 pkt 5), a nie kartą pobytu.\n\nObie mogą prowadzić do pobytu stałego: nieprzerwany pobyt **5 lat** na podstawie zgody\nhumanitarnej albo **10 lat** na pobycie tolerowanym, ale tylko udzielonym na podstawie\nart. 351 pkt 1 lub 3 ustawy o cudzoziemcach (ustawa o cudzoziemcach, art. 195 ust. 1\npkt 6 lit. a i b) — patrz `pobyt-staly-podstawy`.\n\n## Czego tu nie ma\n\nPrzesłanek udzielenia obu zgód, organu właściwego w każdym przypadku ani przebiegu\npostępowania **nie ma w opracowanych źródłach**. Wiadomo tyle, że są one oceniane przez\norgan we własnym postępowaniu, zwykle w związku ze sprawą powrotową — **nie „zamawia się\"\nich wnioskiem o kartę pobytu**.\n\nJeżeli użytkownik pyta o nie w kontekście nielegalnego pobytu, przejdź do\n`nielegalny-pobyt` i skieruj do pomocy prawnej — to nie jest ścieżka do przejścia\nsamodzielnie."
   },
   {
    "id": "kontrola-dokumentow",
@@ -1418,13 +1480,14 @@
     "293",
     "294",
     "295",
-    "296"
+    "296",
+    "297"
    ],
    "artykuly_zakazane": [],
    "wyklucza": [],
    "organ": "Straż Graniczna",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "kontrola dokumentów",
@@ -1437,23 +1500,30 @@
     "поліція зупинила"
    ],
    "sciezka": "tresc/procedura/kontrola-dokumentow.md",
-   "bajty": 1010,
-   "tresc": "Cudzoziemiec jest **zobowiązany mieć przy sobie ważny dokument podróży** oraz dokumenty\npotwierdzające prawo pobytu w Polsce, jeżeli są wymagane (ustawa o cudzoziemcach, art. 288).\n\nKontrolę legalności pobytu prowadzą **Straż Graniczna i Policja**, a w określonym zakresie\ntakże Szef Urzędu do Spraw Cudzoziemców, wojewoda oraz służba celno-skarbowa (art. 289).\n\n## Czego mogą żądać\n\nOkazania dokumentów potwierdzających tożsamość oraz prawo pobytu, a także wskazania celu\npobytu i źródeł utrzymania (art. 293–294). Może zostać pobrany odcisk palca w celu\nustalenia tożsamości (art. 295).\n\n## Co się dzieje po kontroli\n\nJeżeli kontrola wykaże nielegalność pobytu, sporządza się protokół, który może stać się\npodstawą dalszego postępowania w sprawie zobowiązania do powrotu (art. 296–298).\n\nJeżeli pytanie dotyczy sytuacji po takiej kontroli, przejdź do `nielegalny-pobyt`\ni `odwolanie-od-strazy-granicznej` — tam są terminy, które łatwo przegapić."
+   "bajty": 1344,
+   "tresc": "Cudzoziemiec jest **obowiązany posiadać ważny dokument podróży** oraz dokumenty\nuprawniające do pobytu w Polsce, jeżeli są wymagane (ustawa o cudzoziemcach, art. 288).\nUstawa mówi o posiadaniu, a nie wprost o noszeniu przy sobie; przy kontroli trzeba je\njednak okazać (ustawa o cudzoziemcach, art. 294 ust. 1).\n\nKontrolę legalności pobytu prowadzą **Straż Graniczna i Policja**, a w określonym zakresie\ntakże Szef Urzędu do Spraw Cudzoziemców, wojewoda oraz służba celno-skarbowa (art. 289).\n\n## Czego mogą żądać\n\nOkazania dokumentu podróży i dokumentów uprawniających do pobytu, środków na utrzymanie\ni powrót, dokumentów uprawniających do pracy oraz potwierdzających cel i warunki pobytu\n(ustawa o cudzoziemcach, art. 293). Mogą zostać pobrane odciski palców do sprawdzenia\nw Wizowym Systemie Informacyjnym (ustawa o cudzoziemcach, art. 295).\n\n## Co się dzieje po kontroli\n\nJeżeli kontrola wykaże nielegalność pobytu, sporządza się protokół, który może stać się\npodstawą dalszego postępowania w sprawie zobowiązania do powrotu; przy pobycie legalnym —\ntylko notatkę (ustawa o cudzoziemcach, art. 296 ust. 1 i art. 297).\n\nJeżeli pytanie dotyczy sytuacji po takiej kontroli, przejdź do `nielegalny-pobyt`\ni `odwolanie-od-strazy-granicznej` — tam są terminy, które łatwo przegapić."
   },
   {
    "id": "mos-inpol",
    "tytul": "MOS i inPOL — czym są i czym nie są",
    "ustawa": "ustawa o cudzoziemcach",
    "artykuly": [
+    "106c",
+    "106d",
+    "106k",
+    "106l",
     "108",
+    "203c",
+    "219c",
     "225a",
-    "225b"
+    "225b",
+    "225c"
    ],
    "artykuly_zakazane": [],
    "wyklucza": [],
    "organ": "Szef Urzędu do Spraw Cudzoziemców",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "MOS",
@@ -1479,8 +1549,8 @@
     "перевірити статус"
    ],
    "sciezka": "tresc/procedura/mos-inpol.md",
-   "bajty": 1215,
-   "tresc": "**MOS (Moduł Obsługi Spraw)** to system teleinformatyczny prowadzony przez Szefa Urzędu do\nSpraw Cudzoziemców, pozwalający złożyć wniosek o pobyt czasowy, stały i status rezydenta UE\n**w formie elektronicznej** wraz z załącznikami (ustawa o cudzoziemcach, art. 225a ust. 1).\n\nKonto w MOS może założyć sam cudzoziemiec, rodzic małoletniego, opiekun albo kurator\nmałoletniego bez opieki (art. 225b ust. 1); logowanie wymaga uwierzytelnienia na zasadach\nogólnych e-administracji.\n\n**MOS jest kanałem złożenia wniosku do wojewody, a nie osobnym organem.** Nie pisz, że\nwniosek „składa się do MOS\" w sensie właściwości — patrz `wlasciwy-organ`.\n\n## inPOL\n\nSłuży do śledzenia statusu sprawy. **Nie występuje w żadnym z opracowanych tekstów ustaw**,\nwięc nie przypisuj mu skutków prawnych ani terminów wynikających z przepisów.\n\n## Zaświadczenie zamiast stempla\n\nReforma zastępująca stempel w paszporcie **elektronicznym zaświadczeniem** o złożeniu\nwniosku (nowa redakcja art. 108) **nie weszła jeszcze w życie w pełnym zakresie** —\nszczegóły i powód w `wejscie-w-zycie-nowelizacji`. Nie twierdź, że nowy system już działa,\nbez sprawdzenia aktualnego komunikatu."
+   "bajty": 2138,
+   "tresc": "**MOS (Moduł Obsługi Spraw)** to system teleinformatyczny prowadzony przez Szefa Urzędu do\nSpraw Cudzoziemców (ustawa o cudzoziemcach, art. 225a ust. 1).\n\n**Od 27 kwietnia 2026 r. wniosek o pobyt czasowy, stały i rezydenta długoterminowego UE\nskłada się wyłącznie elektronicznie przez MOS.** Wniosek złożony w inny sposób, na przykład\nna papierze w urzędzie, pozostawia się bez rozpoznania (ustawa o cudzoziemcach, art. 106c,\nart. 203c i art. 219c). Papierowo składa się tylko wniosek jednostki przyjmującej przy\nprzeniesieniu wewnątrzkorporacyjnym i wniosek członka rodziny w Polsce o pobyt dla bliskiego\nprzebywającego za granicą (ustawa o cudzoziemcach, art. 106k i art. 106l).\n\nWniosek uznaje się za złożony dopiero wtedy, gdy jest podpisany profilem zaufanym albo\npodpisem kwalifikowanym i system wyda **urzędowe poświadczenie odbioru (UPO)** (ustawa\no cudzoziemcach, art. 106d ust. 3 i 6). Przy wniosku składanym w ostatnim dniu legalnego\npobytu to UPO jest dowodem terminu. Gdy MOS nie działa, wniosek składa się najpóźniej\nw 3. dniu roboczym po usunięciu awarii i uznaje za złożony w pierwszym dniu awarii (ustawa\no cudzoziemcach, art. 225c ust. 1).\n\nKonto w MOS zakłada sam cudzoziemiec albo rodzic, opiekun lub kurator małoletniego;\nlogowanie odbywa się przez login.gov.pl, a wojewoda zapewnia pomoc przy zakładaniu konta\n(ustawa o cudzoziemcach, art. 225b ust. 1, 2 i 4).\n\n**MOS jest kanałem złożenia wniosku do wojewody, a nie osobnym organem.** Decyzję wydaje\nwojewoda — patrz `wlasciwy-organ`.\n\n## Zaświadczenie zamiast stempla\n\nZamiast stempla w paszporcie wojewoda wydaje **zaświadczenie** o złożeniu wniosku o pobyt\nczasowy: z kodem QR, doręczane przez MOS, bez opłaty skarbowej. Dostaje je tylko ten, kto\nzłożył wniosek w terminie i bez braków formalnych albo uzupełnił je w terminie (ustawa\no cudzoziemcach, art. 108 ust. 1 pkt 1 i ust. 3–6). Patrz `wezwanie-braki`.\n\n## inPOL\n\nSłuży do śledzenia statusu sprawy. **Nie występuje w żadnym z opracowanych tekstów ustaw**,\nwięc nie przypisuj mu skutków prawnych ani terminów wynikających z przepisów."
   },
   {
    "id": "ubezpieczenie-zdrowotne",
@@ -1561,7 +1631,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "gdzie złożyć",
@@ -1585,8 +1655,8 @@
     "воєвода"
    ],
    "sciezka": "tresc/procedura/wlasciwy-organ.md",
-   "bajty": 1414,
-   "tresc": "**Wniosek o zezwolenie na pobyt składa się u wojewody**, właściwego ze względu na miejsce\npobytu cudzoziemca — to wojewoda wydaje decyzję (ustawa o cudzoziemcach, art. 104).\nW praktyce jest to **urząd wojewódzki**, na przykład Mazowiecki Urząd Wojewódzki.\n\n**Nie w Urzędzie do Spraw Cudzoziemców.** To bardzo częsta pomyłka, która wysyła człowieka\npod zły adres.\n\n## Kto czym się zajmuje\n\n| organ | rola |\n|---|---|\n| **wojewoda** | przyjmuje wnioski i wydaje decyzje o pobycie czasowym, stałym i rezydenta UE; prowadzi też sprawy o uznanie za obywatela polskiego |\n| **Szef Urzędu do Spraw Cudzoziemców** | druga instancja — rozpatruje odwołania od decyzji wojewody; jest też operatorem systemu MOS |\n| **Straż Graniczna** | wydaje decyzje o zobowiązaniu do powrotu i przyjmuje wnioski o ochronę międzynarodową |\n| **konsul** | przyjmuje wnioski wizowe; odmowę wizy rozpatruje ten sam organ, który ją wydał |\n| **organ gminy** | wnioski o PESEL, w tym PESEL ze statusem UKR |\n\n## MOS i inPOL\n\n**MOS** to elektroniczny kanał złożenia wniosku **do wojewody**, a nie osobny organ ani\nalternatywny adresat. Nie pisz, że wniosek „składa się do MOS\" w sensie właściwości —\nskłada się go do wojewody, przez MOS albo osobiście.\n\n**inPOL** służy do śledzenia statusu sprawy. Nie jest terminem żadnej z opracowanych\nustaw, więc nie przypisuj mu skutków prawnych."
+   "bajty": 1873,
+   "tresc": "**Wniosek o zezwolenie na pobyt składa się do wojewody**, właściwego ze względu na miejsce\npobytu cudzoziemca — to wojewoda wydaje decyzję (ustawa o cudzoziemcach, art. 104 ust. 1).\nW praktyce jest to **urząd wojewódzki**, na przykład Mazowiecki Urząd Wojewódzki. Dwa\nwyjątki: przy przeniesieniu wewnątrzkorporacyjnym właściwy jest wojewoda siedziby\njednostki przyjmującej, a przy łączeniu z rodziną osoby przebywającej za granicą — wojewoda\nmiejsca pobytu członka rodziny w Polsce (ustawa o cudzoziemcach, art. 104 ust. 1a i 1b).\n\n**Nie w Urzędzie do Spraw Cudzoziemców.** To bardzo częsta pomyłka, która wysyła człowieka\npod zły adres.\n\n## Kto czym się zajmuje\n\n| organ | rola |\n|---|---|\n| **wojewoda** | przyjmuje wnioski i wydaje decyzje o pobycie czasowym, stałym i rezydenta UE; prowadzi też sprawy o uznanie za obywatela polskiego |\n| **Szef Urzędu do Spraw Cudzoziemców** | druga instancja — rozpatruje odwołania od decyzji wojewody; jest też operatorem systemu MOS |\n| **Straż Graniczna** | wydaje decyzje o zobowiązaniu do powrotu i przyjmuje wnioski o ochronę międzynarodową |\n| **konsul** | przyjmuje wnioski wizowe; odmowę wizy rozpatruje ten sam organ, który ją wydał |\n| **organ gminy** | wnioski o PESEL, w tym PESEL ze statusem UKR |\n\n## MOS i inPOL\n\n**MOS** to elektroniczny kanał złożenia wniosku **do wojewody**, a nie osobny organ ani\nalternatywny adresat. Nie pisz, że wniosek „składa się do MOS\" w sensie właściwości —\nskłada się go do wojewody. Od 27 kwietnia 2026 r. wniosek o pobyt czasowy, stały\ni rezydenta UE składa się **wyłącznie przez MOS**, a wniosek papierowy pozostaje bez\nrozpoznania — szczegóły i wyjątki w `mos-inpol`.\n\n**inPOL** służy do śledzenia statusu sprawy. Nie jest terminem żadnej z opracowanych\nustaw, więc nie przypisuj mu skutków prawnych."
   },
   {
    "id": "rezydent-ue-warunki",
@@ -1603,7 +1673,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "rezydent długoterminowy",
@@ -1630,13 +1700,21 @@
   {
    "id": "cukr",
    "tytul": "Karta pobytu CUKR dla obywateli Ukrainy",
-   "ustawa": null,
-   "artykuly": [],
+   "ustawa": "ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy",
+   "artykuly": [
+    "42c",
+    "42d",
+    "42p",
+    "42r",
+    "42t",
+    "42u",
+    "42x"
+   ],
    "artykuly_zakazane": [],
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": "https://www.gov.pl/web/udsc/CUKR-procedura",
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "CUKR",
@@ -1653,8 +1731,8 @@
     "wyjazd z Polski z kartą CUKR"
    ],
    "sciezka": "tresc/ukr/cukr.md",
-   "bajty": 1843,
-   "tresc": "Pełna nazwa to karta pobytu z adnotacją **„Poprzednio posiadacz ochrony czasowej\"**.\nPotwierdza zezwolenie na pobyt czasowy udzielone na szczególnych warunkach, **na 3 lata**.\n\n- **Wnioski od 4 maja 2026 r.**\n- **Termin składania: do 4 marca 2027 r.**\n- **Wyłącznie elektronicznie przez portal MOS.** Nie ma ścieżki papierowej.\n- **Warunek stażowy:** nieprzerwany aktywny status UKR przez **co najmniej 365 dni**, przy\n  czym status musi być posiadany zarówno w dniu złożenia wniosku, jak i w dniu wydania karty.\n- **Opłaty: 340 zł** za zezwolenie oraz **100 zł** za samą kartę — dwie odrębne płatności\n  (patrz `oplaty-karta-pobytu`).\n\nUprawnieni to obywatele Ukrainy i określeni członkowie rodzin, którzy przybyli po\n23 lutego 2022 r. w związku z wojną, oraz dzieci urodzone w Polsce po tej dacie matkom\nze statusem CUKR.\n\n## Na co uważać\n\nWarunek 365 dni **aktywnego** statusu UKR oznacza, że osoba, której ochrona wygasła po\ndrodze — na przykład przez wyjazd ponad 30 dni albo utratę statusu na rzecz NUE — może nie\nspełniać wymogu. Patrz `ukr-ochrona-czasowa` i `ukr-przepisy-przejsciowe`.\n\nCo dzieje się z zezwoleniem potwierdzonym kartą CUKR, gdy jej posiadacz wyjedzie z Polski\nna dłużej — opracowane źródła tego nie mówią. Reguła 30 dni z `ukr-ochrona-czasowa`\ndotyczy statusu UKR, nie karty CUKR: nie przenoś jej na CUKR i nie twierdź, że karta traci\nważność. Powiedz, że tego nie potwierdzasz, i wskaż gov.pl/UDSC.\n\nTen plik nie zawiera numerów artykułów, bo procedura opiera się na przepisach szczególnych\ni na informacji urzędowej, nie na jednym przepisie ustawy o cudzoziemcach. Nie przypisuj\ntych danych do żadnego artykułu.\n\nTermin 4 marca 2027 r. jest datą zmienną — przed udzieleniem odpowiedzi bliżej tej daty\nsprawdź gov.pl/UDSC albo portal MOS."
+   "bajty": 2283,
+   "tresc": "Pełna nazwa to karta pobytu z adnotacją **„Poprzednio posiadacz ochrony czasowej\"**.\nZ dniem jej odbioru status UKR staje się **zezwoleniem na pobyt czasowy na 3 lata**\n(ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy, art. 42p ust. 1 i art. 42r ust. 1).\n\n## Warunki (ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy, art. 42c)\n\nWszystkie naraz:\n\n- status UKR **w dniu 4 czerwca 2025 r.**;\n- status UKR **w dniu złożenia wniosku**;\n- **nieprzerwany status UKR przez co najmniej 365 dni**.\n\nWedług UdSC status UKR trzeba mieć także w dniu wydania karty. Kartę dostaje też dziecko\nurodzone w Polsce, którego matka otrzymała kartę CUKR (ustawa o pomocy obywatelom Ukrainy, art. 42d).\n\n## Jak i do kiedy\n\n- **Wnioski od 4 maja 2026 r., wyłącznie elektronicznie przez MOS** — nie ma ścieżki\n  papierowej. Konto zakłada się na nowo, nawet przy koncie w poprzednim MOS.\n- **Opłaty: 340 zł** za zezwolenie oraz **100 zł** za kartę — dwie odrębne płatności na\n  różne konta (patrz `oplaty-karta-pobytu`).\n- **Złóż do 4 marca 2027 r.** Wniosek złożony do tego dnia gwarantuje legalny pobyt do\n  odbioru karty albo do ostatecznej odmowy (ustawa z 12 marca 2022 r. o pomocy obywatelom\n  Ukrainy, art. 42x). Nie nazywaj tej daty jedynym terminem składania — ustawa wymaga\n  przede wszystkim aktywnego statusu UKR w dniu złożenia.\n\n## Na co uważać\n\n- Kto stracił status UKR po drodze (wyjazd ponad 30 dni, utrata statusu na rzecz NUE),\n  może nie spełniać warunku 365 dni — patrz `ukr-ochrona-czasowa`\n  i `ukr-przepisy-przejsciowe`.\n- **Kartę trzeba odebrać w ciągu 60 dni** od informacji z urzędu; potem zostaje\n  unieważniona, a opłaty przepadają (ustawa o pomocy obywatelom Ukrainy, art. 42r ust. 2).\n- Każdą zmianę miejsca pobytu zgłasza się wojewodzie w **15 dni roboczych** (ustawa o pomocy\n  obywatelom Ukrainy, art. 42u ust. 1).\n- Wyjazd z Polski na **co najmniej 6 miesięcy** jest podstawą cofnięcia zezwolenia przez\n  wojewodę (ustawa o pomocy obywatelom Ukrainy, art. 42t ust. 1 pkt 3). Reguła 30 dni dotyczy statusu UKR, nie\n  karty CUKR — nie mieszaj ich.\n- Po odbiorze karty znikają świadczenia związane ze statusem UKR, w tym bezpłatne\n  zakwaterowanie w ośrodkach zbiorowych (informacja UdSC)."
   },
   {
    "id": "ukr-ochrona-czasowa",
@@ -1697,7 +1775,7 @@
    "wyklucza": [],
    "organ": "organ gminy",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "PESEL",
@@ -1790,7 +1868,7 @@
    "wyklucza": [],
    "organ": "konsul",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "wiza",
@@ -1805,8 +1883,8 @@
     "консульство"
    ],
    "sciezka": "tresc/wizy/wiza-krajowa.md",
-   "bajty": 1540,
-   "tresc": "Wiza krajowa uprawnia do wjazdu i **ciągłego pobytu albo kilku pobytów przekraczających\nłącznie 90 dni** w okresie jej ważności. **Okres ważności wizy nie może przekroczyć roku**\n(ustawa o cudzoziemcach, art. 59).\n\nWizę wydaje się w ściśle określonym celu — katalog w art. 60 ust. 1 obejmuje między innymi\nturystykę, odwiedziny rodziny, biznes, pracę (także na podstawie zezwolenia na pracę\nsezonową lub oświadczenia o powierzeniu pracy), naukę na studiach i w szkole doktorskiej,\nstaż, leczenie, dołączenie do obywatela UE oraz tranzyt.\n\n## Termin rozpatrzenia\n\n**15 dni** od złożenia wniosku, z możliwością przedłużenia do **30 dni** w uzasadnionych\nokolicznościach, a w szczególnych przypadkach konsultacji o kolejne **5 dni**\n(art. 74a ust. 1–2).\n\n## Typowe podstawy odmowy (art. 65 ust. 1, wyliczenie niepełne)\n\nWpis w wykazie osób niepożądanych lub w SIS; brak środków na pobyt i podróż powrotną;\nbrak ubezpieczenia; zagrożenie dla obronności, bezpieczeństwa albo interesów Polski;\nnieprawdziwe dane lub podrobione dokumenty; niepotwierdzony cel albo warunki pobytu;\nuzasadnione wątpliwości co do zamiaru terminowego wyjazdu lub prawdziwości celu podróży.\nDla wiz studenckich przewidziano dodatkowe podstawy (art. 65 ust. 1a–1b).\n\nCo zrobić po odmowie: `odmowa-wizy`. To **nie** jest odwołanie w rozumieniu decyzji\nwojewody ani Straży Granicznej.\n\nCzego tu nie ma: wysokości opłaty wizowej — nie ma jej w opracowanych źródłach, więc nie\npodawaj kwoty z pamięci."
+   "bajty": 1610,
+   "tresc": "Wiza krajowa uprawnia do wjazdu i **ciągłego pobytu albo kilku pobytów przekraczających\nłącznie 90 dni** w okresie jej ważności. **Okres ważności wizy nie może przekroczyć roku**\n(ustawa o cudzoziemcach, art. 59).\n\nWizę wydaje się w ściśle określonym celu — katalog w art. 60 ust. 1 obejmuje między innymi\nturystykę, odwiedziny rodziny, biznes, pracę (także na podstawie zezwolenia na pracę\nsezonową lub oświadczenia o powierzeniu pracy), naukę na studiach i w szkole doktorskiej,\nstaż, leczenie, dołączenie do obywatela UE oraz tranzyt.\n\n## Termin rozpatrzenia\n\n**15 dni** od złożenia wniosku, z możliwością przedłużenia do **30 dni** w uzasadnionych\nprzypadkach; gdy konsul pyta Szefa Urzędu do Spraw Cudzoziemców o przeszkody — do **5 dni**\nod otrzymania jego informacji (ustawa o cudzoziemcach, art. 74a ust. 1–2).\n\n## Typowe podstawy odmowy (art. 65 ust. 1, wyliczenie niepełne)\n\nWpis w wykazie osób niepożądanych lub w SIS; brak środków na pobyt i podróż powrotną;\nbrak ubezpieczenia; zagrożenie dla obronności, bezpieczeństwa albo interesów Polski;\nnieprawdziwe dane lub podrobione dokumenty; niepotwierdzony cel albo warunki pobytu;\nuzasadnione wątpliwości co do zamiaru terminowego wyjazdu lub prawdziwości celu podróży.\nDla wiz studenckich przewidziano dodatkowe podstawy (art. 65 ust. 1a–1b).\n\nCo zrobić po odmowie: `odmowa-wizy`. To **nie** jest odwołanie w rozumieniu decyzji\nwojewody ani Straży Granicznej.\n\nCzego tu nie ma: wysokości opłaty wizowej — nie ma jej w opracowanych źródłach, więc nie\npodawaj kwoty z pamięci."
   },
   {
    "id": "nowe-dane-we-wnioskach",
@@ -1821,7 +1899,7 @@
    "wyklucza": [],
    "organ": "wojewoda",
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "nowe wymagania",
@@ -1835,8 +1913,8 @@
     "нові вимоги"
    ],
    "sciezka": "tresc/zmiany/nowe-dane-we-wnioskach.md",
-   "bajty": 1225,
-   "tresc": "Nowelizacja z 21 listopada 2025 r. dodaje do ustawy o cudzoziemcach kategorie danych, które\nmogą być zbierane w rejestrach i wymagane we wnioskach (nowy art. 13 pkt 27–30):\n\n- **adres w kraju pochodzenia** (pkt 27);\n- **adres w kraju poprzedniego zamieszkania** (pkt 28);\n- **wzór podpisu** (pkt 29);\n- **dane członków rodziny**: imię, nazwisko, data urodzenia, płeć, obywatelstwo, miejsce\n  zamieszkania, stopień pokrewieństwa, informacja o pozostawaniu na utrzymaniu (pkt 30).\n\nDoprecyzowano też pojęcie **„kraj pochodzenia\"** — państwo, którego cudzoziemiec jest\nobywatelem, a przy niemożności ustalenia obywatelstwa lub bezpaństwowości: państwo stałego\nzamieszkania (nowy art. 3 pkt 5d). Rozszerzono wykaz danych o dokumencie tożsamości\ni o dokumencie uprawniającym do pobytu (nowe pkt 17a i 17b).\n\nOsobno: potwierdzeniem złożenia wniosku ma być **elektroniczne zaświadczenie** wydawane\nprzez MOS, zamiast stempla w paszporcie, i nie podlega ono opłacie skarbowej (nowa redakcja\nart. 108).\n\n**Zanim powiesz, że którakolwiek z tych zmian już obowiązuje — sprawdź\n`wejscie-w-zycie-nowelizacji`.** Większość z nich wchodzi w życie dopiero w dniu\nwskazanym odrębnym komunikatem."
+   "bajty": 1165,
+   "tresc": "Nowelizacja z 21 listopada 2025 r. dodaje do ustawy o cudzoziemcach kategorie danych, które\nmogą być zbierane w rejestrach i wymagane we wnioskach (nowy art. 13 pkt 27–30):\n\n- **adres w kraju pochodzenia** (pkt 27);\n- **adres w kraju poprzedniego zamieszkania** (pkt 28);\n- **wzór podpisu** (pkt 29);\n- **dane członków rodziny**: imię, nazwisko, data urodzenia, płeć, obywatelstwo, miejsce\n  zamieszkania, stopień pokrewieństwa, informacja o pozostawaniu na utrzymaniu (pkt 30).\n\nDoprecyzowano też pojęcie **„kraj pochodzenia\"** — państwo, którego cudzoziemiec jest\nobywatelem, a przy niemożności ustalenia obywatelstwa lub bezpaństwowości: państwo stałego\nzamieszkania (nowy art. 3 pkt 5d). Rozszerzono wykaz danych o dokumencie tożsamości\ni o dokumencie uprawniającym do pobytu (nowe pkt 17a i 17b).\n\nOsobno: potwierdzeniem złożenia wniosku jest **zaświadczenie** doręczane przez MOS zamiast\nstempla w paszporcie, wolne od opłaty skarbowej (ustawa o cudzoziemcach, art. 108 ust. 1\npkt 1, ust. 5 i 6).\n\n**Te zmiany obowiązują od 27 kwietnia 2026 r.** (komunikat M.P. z 2026 r. poz. 370) —\npatrz `wejscie-w-zycie-nowelizacji`."
   },
   {
    "id": "wejscie-w-zycie-nowelizacji",
@@ -1851,7 +1929,7 @@
    "wyklucza": [],
    "organ": null,
    "zrodlo": null,
-   "zweryfikowano": "2026-09-14",
+   "zweryfikowano": "2026-12-14",
    "ryzyko": "normalne",
    "slowa": [
     "od kiedy obowiązuje",
@@ -1865,8 +1943,8 @@
     "чи вже діє"
    ],
    "sciezka": "tresc/zmiany/wejscie-w-zycie-nowelizacji.md",
-   "bajty": 1386,
-   "tresc": "**Uwaga na akt prawny.** Numery artykułów w tym pliku należą do samej **ustawy\nnowelizującej z 21 listopada 2025 r.** (Dz. U. poz. 1794), a nie do ustawy o cudzoziemcach.\n\nZnaczna część zmian — nowe redakcje przepisów o danych, o postępowaniu i o systemie MOS —\n**nie weszła w życie od razu**. Wchodzą one w życie **w dniu określonym odrębnym\nkomunikatem Ministra Spraw Wewnętrznych** ogłoszonym w „Monitorze Polskim\", po wdrożeniu\nrozwiązań technicznych (art. 17). Komunikat ogłasza się co najmniej **14 dni** przed\nfaktycznym wdrożeniem.\n\nCzęść przepisów weszła w życie wcześniej: art. 9 i art. 17 — następnego dnia po ogłoszeniu;\nwybrane punkty **od 1 kwietnia 2026 r.** (art. 19 ust. 1 i ust. 2 pkt 3); pozostałe — po\n14 dniach od ogłoszenia albo właśnie na podstawie komunikatu.\n\n## Jak o tym mówić\n\nW tekście jednolitym ustawy o cudzoziemcach według stanu na 7 kwietnia 2026 r. te normy\nnadal figurowały jako „nowa redakcja\" w nawiasach, czyli na tę datę obowiązywała jeszcze\nredakcja dotychczasowa.\n\n**Nie twierdź z przekonaniem, że nowy MOS, zaświadczenie zamiast stempla albo nowy wykaz\ndanych już działają**, bez sprawdzenia aktualnego komunikatu. Jeżeli użytkownik pyta „czy\nto już obowiązuje\", to jest właśnie pytanie o fakt zmienny — sprawdź gov.pl, a jeśli nie\npotwierdzisz, powiedz o tym wprost."
+   "bajty": 1682,
+   "tresc": "**Uwaga na akt prawny.** Numery artykułów w tym pliku należą do samej **ustawy\nnowelizującej z 21 listopada 2025 r.** (Dz. U. poz. 1794), a nie do ustawy o cudzoziemcach.\n\nNajważniejsza część zmian nie weszła w życie od razu: art. 17 ustawy nowelizującej\nz 21 listopada 2025 r. uzależnił ją od komunikatu Ministra Spraw Wewnętrznych\ni Administracji o wdrożeniu rozwiązań technicznych. Komunikat ukazał się 10 kwietnia\n2026 r. (M.P. z 2026 r. poz. 370) i wyznaczył ten dzień na **27 kwietnia 2026 r.**\n\n**Od 27 kwietnia 2026 r. obowiązują** między innymi:\n\n- składanie wniosków o pobyt czasowy, stały i rezydenta UE **wyłącznie przez MOS** —\n  patrz `mos-inpol`;\n- **zaświadczenie** o złożeniu wniosku zamiast stempla w paszporcie;\n- nowy wykaz danych we wnioskach — patrz `nowe-dane-we-wnioskach`;\n- nowe reguły właściwości wojewody — patrz `wlasciwy-organ`.\n\nPozostałe terminy wyznacza art. 19 ustawy nowelizującej z 21 listopada 2025 r.: art. 9\ni art. 17 weszły w życie następnego dnia po ogłoszeniu, wybrane punkty od 1 kwietnia\n2026 r. (art. 19 pkt 3 tej ustawy), a reszta po 14 dniach od ogłoszenia.\n\n## Jak o tym mówić\n\nReforma MOS **już obowiązuje**. Nie pisz, że „dopiero wejdzie w życie\" ani że „czeka na\nkomunikat\", i nie radź składania wniosku na papierze.\n\nTeksty jednolite ustawy o cudzoziemcach wydrukowane przed 27 kwietnia 2026 r. pokazują\nte przepisy w nawiasach jako „nowe brzmienie\". To ślad po dacie wydruku, a nie dowód, że\ndziś obowiązuje stara redakcja.\n\nKartę CUKR dla obywateli Ukrainy uruchomił osobny komunikat (M.P. z 2026 r. poz. 371):\nwnioski od 4 maja 2026 r. — patrz `cukr`."
   }
  ]
 }
