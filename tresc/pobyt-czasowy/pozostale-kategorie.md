@@ -4,7 +4,7 @@ tytul: Pozostałe kategorie pobytu czasowego — orientacja
 ustawa: ustawa o cudzoziemcach
 artykuly: [139a, 157a, 157g]
 organ: wojewoda
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [przeniesienie wewnątrzkorporacyjne, oddelegowanie, staż, stażysta, wolontariat, wolontariusz, intra-corporate transfer, internship, volunteer, стажування, волонтерство, переведення]
 ---

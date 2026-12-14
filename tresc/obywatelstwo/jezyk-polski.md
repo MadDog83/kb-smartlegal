@@ -5,7 +5,7 @@ ustawa: ustawa o obywatelstwie polskim
 artykuly: [30]
 organ: wojewoda
 zrodlo: https://bip.lubuskie.uw.gov.pl/sprawy_obywatelskie/Uznanie_za_obywatela_polskiego
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [znajomość języka polskiego, certyfikat B1, egzamin z polskiego, poziom B1, język polski do obywatelstwa, Polish language certificate, B1 level, знання польської мови, сертифікат B1, іспит з польської]
 ---
@@ -20,6 +20,9 @@ Wystarcza jedno z trzech:
 - **świadectwo ukończenia szkoły za granicą z wykładowym językiem polskim**.
 
 Zwykłe zaświadczenie z kursu językowego nie wystarcza — poświadczenie musi być urzędowe.
+**Świadectwo szkoły policealnej też nie wystarcza** (ustawa o obywatelstwie polskim,
+art. 30 ust. 2a); przejściowe wyjątki dla takich świadectw dotyczyły tylko spraw wszczętych
+do 30 czerwca 2026 r.
 
 **Zwolnieni** są małoletni ubiegający się na podstawie art. 30 ust. 1 pkt 4–5 ustawy
 o obywatelstwie polskim, czyli dzieci, których rodzic jest obywatelem Polski albo odzyskał

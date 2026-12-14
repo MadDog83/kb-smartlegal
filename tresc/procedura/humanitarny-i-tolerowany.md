@@ -2,9 +2,9 @@
 id: humanitarny-i-tolerowany
 tytul: Zgoda na pobyt ze względów humanitarnych i pobyt tolerowany
 ustawa: ustawa o cudzoziemcach
-artykuly: [195, 226, 240, 243]
+artykuly: [195, 226, 240, 243, 351]
 organ: Straż Graniczna
-zweryfikowano: 2026-09-14
+zweryfikowano: 2026-12-14
 ryzyko: normalne
 slowa: [pobyt humanitarny, względy humanitarne, pobyt tolerowany, zgoda na pobyt, humanitarian stay, tolerated stay, гуманітарне перебування, толероване перебування]
 ---
@@ -19,8 +19,9 @@ uprawnionych do karty pobytu (art. 240).
 katalogu dokumentów dla cudzoziemców (art. 226 pkt 5), a nie kartą pobytu.
 
 Obie mogą prowadzić do pobytu stałego: nieprzerwany pobyt **5 lat** na podstawie zgody
-humanitarnej albo **10 lat** na pobycie tolerowanym (art. 195 ust. 1 pkt 6a i 6b) —
-patrz `pobyt-staly-podstawy`.
+humanitarnej albo **10 lat** na pobycie tolerowanym, ale tylko udzielonym na podstawie
+art. 351 pkt 1 lub 3 ustawy o cudzoziemcach (ustawa o cudzoziemcach, art. 195 ust. 1
+pkt 6 lit. a i b) — patrz `pobyt-staly-podstawy`.
 
 ## Czego tu nie ma
 
