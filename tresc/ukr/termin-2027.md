@@ -19,7 +19,8 @@ w tym temacie.
 - **4 marca 2027 r. to inne terminy**, z ustawy z 12 marca 2022 r. o pomocy obywatelom
   Ukrainy i z ustawy z 23 stycznia 2026 r.: koniec przedłużenia z mocy prawa wiz krajowych,
   zezwoleń na pobyt czasowy i kart pobytu obywateli Ukrainy, ważność dawnych zaświadczeń,
-  termin wniosków o kartę CUKR (`cukr`) i koniec zawieszenia terminów w sprawach pobytowych
+  data, do której wniosek o kartę CUKR gwarantuje legalny pobyt w trakcie sprawy — sam wniosek
+  można złożyć też później (`cukr`), i koniec zawieszenia terminów w sprawach pobytowych
   (`bezczynnosc`).
 
 Nigdy nie mów, że ochrona czasowa kończy się 4 marca 2027 r. Na pytanie „do kiedy mogę
