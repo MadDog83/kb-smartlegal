@@ -51,7 +51,9 @@ function artykuly(tekst) {
   for (const czesc of linie.join("\n").split(/\n(?=[[<]?Art\. \d+[a-z]*\. )/)) {
     const m = czesc.match(/^([[<]?)Art\. (\d+[a-z]*)\. /);
     if (!m) continue;
-    const tresc = czesc.replace(/\s+/g, " ").trim();
+    // Numer publikacji innej ustawy, np. „(Dz. U. z 2026 r. poz. 199)", zmienia się przy każdym
+    // jej nowym tekście jednolitym, a treść przepisu zostaje ta sama (fałszywy alarm 21.12.2026).
+    const tresc = czesc.replace(/\s+/g, " ").replace(/\(Dz\. ?U\. [^()]*\)/g, "(Dz. U.)").trim();
     if (m[1] === "<" || !(m[2] in out)) out[m[2]] = tresc;
   }
   return out;

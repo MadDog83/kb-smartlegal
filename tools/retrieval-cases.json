@@ -865,5 +865,54 @@
     "oczekiwane": [
       "bezczynnosc"
     ]
+  },
+  {
+    "id": "absolwent-praca-pl",
+    "q": "Czy absolwent polskiej uczelni może pracować bez zezwolenia na pracę?",
+    "oczekiwane": [
+      "praca-studenta"
+    ]
+  },
+  {
+    "id": "absolwent-praca-ua",
+    "q": "Я закінчив університет у Польщі, випускник. Чи можу працювати без дозволу?",
+    "oczekiwane": [
+      "praca-studenta"
+    ]
+  },
+  {
+    "id": "absolwent-praca-en",
+    "q": "Can I work after graduation from a Polish university without a work permit?",
+    "oczekiwane": [
+      "praca-studenta"
+    ]
+  },
+  {
+    "id": "utrata-karty-en2",
+    "q": "I lost my residence card. How many days do I have to apply for a replacement card?",
+    "oczekiwane": [
+      "utrata-karty-pobytu"
+    ]
+  },
+  {
+    "id": "cukr-termin-pl",
+    "q": "Czy wniosek o kartę CUKR można złożyć po 4 marca 2027?",
+    "oczekiwane": [
+      "cukr"
+    ]
+  },
+  {
+    "id": "cukr-termin-ua",
+    "q": "Чи можна подати на карту CUKR після 4 березня 2027?",
+    "oczekiwane": [
+      "cukr"
+    ]
+  },
+  {
+    "id": "cukr-termin-en",
+    "q": "Can I apply for the CUKR card after 4 March 2027?",
+    "oczekiwane": [
+      "cukr"
+    ]
   }
 ]

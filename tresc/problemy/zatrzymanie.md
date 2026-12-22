@@ -5,7 +5,7 @@ ustawa: ustawa o cudzoziemcach
 artykuly: [394, 398]
 organ: Straż Graniczna
 zrodlo: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130001650
-zweryfikowano: 2026-10-22
+zweryfikowano: 2026-12-22
 ryzyko: wysokie
 slowa: [zatrzymanie, ośrodek strzeżony, areszt dla cudzoziemców, detencja, zatrzymali mnie, detention, detention centre, затримання, центр для іноземців]
 ---

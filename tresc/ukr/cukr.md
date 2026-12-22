@@ -5,7 +5,7 @@ ustawa: ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy
 artykuly: [42c, 42d, 42p, 42r, 42t, 42u, 42x]
 organ: wojewoda
 zrodlo: https://www.gov.pl/web/udsc/CUKR-procedura
-zweryfikowano: 2026-12-14
+zweryfikowano: 2026-12-22
 ryzyko: normalne
 slowa: [CUKR, karta CUKR, karta pobytu dla Ukraińców, poprzednio posiadacz ochrony czasowej, UKR karta, CUKR card, карта CUKR, карта побуту для українців, карта побиту для українців, виїзд з Польщі з CUKR, leaving Poland with CUKR, wyjazd z Polski z kartą CUKR]
 ---
@@ -31,10 +31,11 @@ urodzone w Polsce, którego matka otrzymała kartę CUKR (ustawa o pomocy obywat
   papierowej. Konto zakłada się na nowo, nawet przy koncie w poprzednim MOS.
 - **Opłaty: 340 zł** za zezwolenie oraz **100 zł** za kartę — dwie odrębne płatności na
   różne konta (patrz `oplaty-karta-pobytu`).
-- **Złóż do 4 marca 2027 r.** Wniosek złożony do tego dnia gwarantuje legalny pobyt do
-  odbioru karty albo do ostatecznej odmowy (ustawa z 12 marca 2022 r. o pomocy obywatelom
-  Ukrainy, art. 42x). Nie nazywaj tej daty jedynym terminem składania — ustawa wymaga
-  przede wszystkim aktywnego statusu UKR w dniu złożenia.
+- **4 marca 2027 r. nie jest terminem końcowym.** UdSC potwierdził 18 grudnia 2026 r., że
+  wniosek można złożyć także później, jeśli spełnia się warunki, zwłaszcza ma się aktywny
+  status UKR w dniu złożenia. **Lepiej jednak zdążyć do 4 marca 2027 r.**: tylko wniosek
+  złożony do tego dnia gwarantuje legalny pobyt do odbioru karty albo do ostatecznej odmowy
+  (ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy, art. 42x).
 
 ## Na co uważać
 
