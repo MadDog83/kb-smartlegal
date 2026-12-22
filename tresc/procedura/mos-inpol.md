@@ -38,7 +38,8 @@ wojewoda — patrz `wlasciwy-organ`.
 Zamiast stempla w paszporcie wojewoda wydaje **zaświadczenie** o złożeniu wniosku o pobyt
 czasowy: z kodem QR, doręczane przez MOS, bez opłaty skarbowej. Dostaje je tylko ten, kto
 złożył wniosek w terminie i bez braków formalnych albo uzupełnił je w terminie (ustawa
-o cudzoziemcach, art. 108 ust. 1 pkt 1 i ust. 3–6). Patrz `wezwanie-braki`.
+o cudzoziemcach, art. 108 ust. 1 pkt 1 i ust. 3–6). Patrz
+`wezwanie-do-uzupelnienia`.
 
 ## inPOL
 

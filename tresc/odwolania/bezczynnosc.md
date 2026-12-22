@@ -5,7 +5,7 @@ ustawa: ustawa z 12 marca 2022 r. o pomocy obywatelom Ukrainy
 artykuly: [100d]
 organ: wojewoda
 zrodlo: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220000583
-zweryfikowano: 2026-10-22
+zweryfikowano: 2026-12-22
 ryzyko: wysokie
 slowa: [bezczynność, przewlekłość, urząd nie odpowiada, czekam od roku, ponaglenie, skarga na bezczynność, nie ma decyzji, inactivity, delay, no decision, бездіяльність, урядк не відповідає, чекаю рік, has not decided, no decision for a year, complain about the delay, довго не розглядають, немає рішення рік, nie wydał decyzji]
 ---
@@ -22,11 +22,11 @@ pobyt czasowy, pobyt stały i status rezydenta UE oraz o zmianę zezwolenia na p
 W tym okresie:
 
 - wojewoda **nie ma obowiązku** zawiadamiać o niezałatwieniu sprawy w terminie;
-- **nie przekazuje ponagleń** do Szefa Urzędu do Spraw Cudzoziemców;
-- **przepisów o bezczynności i przewlekłości nie stosuje się**;
+- **przepisów o bezczynności organu nie stosuje się**;
+- opóźnienie **nie może być podstawą** środków prawnych dotyczących bezczynności lub
+  przewlekłości, czyli ponaglenia ani skargi;
 - organu **nie można ukarać grzywną** ani obciążyć sankcją finansową za przekroczenie
-  terminu, a opóźnienie nie stanowi podstawy roszczeń z tytułu naruszenia prawa do
-  szybkiego załatwienia sprawy.
+  terminu.
 
 Zawieszenie biegu terminów **nie wstrzymuje rozpatrywania spraw** — wnioski są nadal
 rozpatrywane i przyjmowane.

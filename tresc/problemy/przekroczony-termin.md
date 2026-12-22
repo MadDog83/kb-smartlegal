@@ -5,7 +5,7 @@ ustawa: ustawa o cudzoziemcach
 artykuly: [105, 108, 299, 315]
 organ: Straż Graniczna
 zrodlo: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130001650
-zweryfikowano: 2026-10-22
+zweryfikowano: 2026-12-22
 ryzyko: wysokie
 slowa: [przekroczyłem termin, po terminie, przeterminowana wiza, wygasła wiza, zostałem dłużej, overstay, overstayed, expired visa, прострочив, протермінована віза, залишився довше]
 ---
@@ -36,7 +36,8 @@ dłużej.
   wyjazdu 8–30 dni (art. 315 ust. 1) i zakaz ponownego wjazdu.
 - Że im dłużej trwa taki stan, tym gorzej — ale że samodzielne pójście do urzędu bez
   rozpoznania sytuacji może przyspieszyć decyzję powrotową.
-- Że realne ścieżki (ochrona międzynarodowa, status UKR, przesłanki humanitarne) trzeba
+- Że realne ścieżki (ochrona międzynarodowa, status UKR, przesłanki humanitarne
+  lub rodzinne — patrz `nielegalny-pobyt`) trzeba
   ocenić indywidualnie.
 
 **Zawsze skieruj do adwokata lub organizacji pomocy prawnej dla migrantów** i zaproponuj

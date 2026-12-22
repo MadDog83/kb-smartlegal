@@ -2,10 +2,10 @@
 id: ukr-ochrona-czasowa
 tytul: Ochrona czasowa dla obywateli Ukrainy — podstawa i kiedy wygasa
 ustawa: ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP
-artykuly: [106, 109b]
+artykuly: [106, 109b, 110a]
 organ: organ gminy
 zrodlo: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031281176
-zweryfikowano: 2026-10-22
+zweryfikowano: 2026-12-22
 ryzyko: wysokie
 slowa: [ochrona czasowa, status UKR, UKR, uchodźcy z Ukrainy, wygaśnięcie ochrony, temporary protection, тимчасовий захист, статус UKR, коли втрачається захист]
 ---
@@ -23,7 +23,7 @@ dopóki obowiązuje decyzja Rady UE o ochronie czasowej, obecnie do 4 marca 2028
 
 Ochrona czasowa **wygasa** między innymi, gdy cudzoziemiec:
 
-1. **nie złożył wniosku o PESEL** w wyznaczonym terminie;
+1. **nie złożył wniosku o PESEL** w ciągu 30 dni od przekroczenia granicy (art. 110a ust. 2);
 2. **wyjechał z Polski na okres dłuższy niż 30 dni**;
 3. pisemnie **zrzekł się** ochrony w dowolnym organie gminy;
 4. **otrzymał** zezwolenie na pobyt stały lub czasowy, status rezydenta UE, status uchodźcy,

@@ -5,7 +5,7 @@ ustawa: ustawa z 23 stycznia 2026 r. o wygaszeniu rozwiązań
 artykuly: [20, 24, 25, 26]
 organ: organ gminy
 zrodlo: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000203
-zweryfikowano: 2026-10-22
+zweryfikowano: 2026-12-22
 ryzyko: wysokie
 slowa: [potwierdzenie tożsamości, status NUE, straciłem status UKR, paszport do gminy, stary PESEL, NUE, підтвердження особи, статус NUE, втратив статус UKR]
 ---
@@ -37,5 +37,6 @@ pomocy prawnej, bo w grę wchodzi legalność pobytu.
 - PESEL uzyskany na podstawie Karty Polaka lub innego dokumentu ze zdjęciem, bez paszportu:
   potwierdzenie tożsamości dokumentem podróży w ciągu **60 dni od daty jego wydania**
   (art. 26 ust. 1).
-- Zaświadczenia wydane pod starą ustawą i nieanulowane **zachowują ważność do 4 marca
-  2027 r.** (art. 20 ust. 1).
+- Zaświadczenia o ochronie czasowej wydane przez Szefa Urzędu do Spraw Cudzoziemców przed
+  5 marca 2026 r. **zachowują ważność do 4 marca 2027 r.**, chyba że wcześniej nadano PESEL
+  ze statusem UKR albo zaświadczenie unieważniono (art. 20 ust. 1).

@@ -5,7 +5,7 @@ ustawa: ustawa o obywatelstwie polskim
 artykuly: [30]
 organ: wojewoda
 zrodlo: https://www.gov.pl/web/uw-lodzki/uznanie-za-obywatela-polskiego
-zweryfikowano: 2026-10-22
+zweryfikowano: 2026-12-22
 ryzyko: wysokie
 slowa: [odmowa obywatelstwa, odwołanie obywatelstwo, ile trwa obywatelstwo, gdzie złożyć wniosek o obywatelstwo, termin obywatelstwo, citizenship refused, citizenship appeal, відмова у громадянстві, оскарження громадянства, скільки триває, ile trwa uznanie za obywatela, how long does citizenship take, citizenship decision, скільки розглядають громадянство, w sprawie obywatelstwa, на громадянство, ile czeka się na obywatelstwo, рішення про громадянство]
 ---
