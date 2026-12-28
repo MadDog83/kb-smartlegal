@@ -4,8 +4,8 @@ tytul: Utrata pracy przy zezwoleniu na pobyt czasowy i pracę
 ustawa: ustawa o cudzoziemcach
 artykuly: [101, 114, 121, 123]
 organ: wojewoda
-zrodlo: https://www.biznes.gov.pl/pl/portal/00210
-zweryfikowano: 2026-10-22
+zrodlo: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130001650
+zweryfikowano: 2026-12-22
 ryzyko: wysokie
 wyklucza: [utrata-karty-pobytu]
 slowa: [utrata pracy, straciłem pracę, stracić pracę, zwolnili mnie, zwolnienie z pracy, bez pracy, koniec umowy, rozwiązanie umowy, pracodawca mnie zwolnił, lost my job, lost job, fired, laid off, unemployed, втратив роботу, втрата роботи, звільнили, без роботи, закінчився договір]

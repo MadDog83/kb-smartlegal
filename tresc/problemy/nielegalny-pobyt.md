@@ -2,10 +2,10 @@
 id: nielegalny-pobyt
 tytul: Pobyt w Polsce bez ważnego tytułu pobytowego
 ustawa: ustawa o cudzoziemcach
-artykuly: [100, 315, 318, 319, 321]
+artykuly: [100, 187, 191, 315, 318, 319, 321]
 organ: Straż Graniczna
 zrodlo: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130001650
-zweryfikowano: 2026-10-22
+zweryfikowano: 2026-12-22
 ryzyko: wysokie
 slowa: [nielegalny pobyt, nielegalnie, bez dokumentów, przeszedłem granicę, przekroczyłem granicę, illegal stay, illegally, illegal crossing, without documents, нелегально, нелегальний, незаконний перетин, без документів]
 ---
@@ -38,9 +38,11 @@ O tym trzeba uprzedzić uczciwie, zanim padnie jakakolwiek rada proceduralna.
   Granicznej; na czas postępowania pobyt jest legalny).
 - Dla obywateli Ukrainy — **ochrona czasowa / status UKR**, jeżeli osoba podlega tym
   przepisom. Nie zakładaj tego z góry: pytaj, nie domyślaj się obywatelstwa.
-- Wąskie podstawy: **zgoda na pobyt ze względów humanitarnych** oraz przesłanki dla ofiar
-  handlu ludźmi. Ocenia je organ we własnym postępowaniu — nie „zamawia się" ich wnioskiem
-  o kartę pobytu.
+- **Wyjątek rodzinny:** nielegalny pobyt nie blokuje zezwolenia, gdy pobyt jest niezbędny dla
+  poszanowania życia rodzinnego albo wyjazd istotnie zagrażałby rozwojowi dziecka (art. 187
+  pkt 6–7 i art. 191 ust. 1 pkt 4). Wojewoda ocenia to indywidualnie — najpierw prawnik.
+- Wąskie podstawy: **zgoda na pobyt ze względów humanitarnych** i ochrona ofiar handlu ludźmi.
+  Ocenia je organ we własnym postępowaniu, nie na wniosek o kartę pobytu.
 
 ## Czego nie wolno napisać
 

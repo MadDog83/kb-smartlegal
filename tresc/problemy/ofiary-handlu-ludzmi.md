@@ -5,14 +5,14 @@ ustawa: ustawa o cudzoziemcach
 artykuly: [170, 171, 172, 195]
 organ: Straż Graniczna
 zrodlo: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130001650
-zweryfikowano: 2026-10-22
+zweryfikowano: 2026-12-22
 ryzyko: wysokie
 slowa: [handel ludźmi, ofiara handlu ludźmi, wyzysk, zmuszanie do pracy, trafficking, victim of trafficking, торгівля людьми, жертва торгівлі людьми, примус]
 ---
 
 Osobie, wobec której istnieje **domniemanie**, że jest ofiarą handlu ludźmi, wydaje się
 **zaświadczenie**, na podstawie którego pobyt uznaje się za legalny przez okres jego
-ważności — **3 miesiące**, a dla małoletnich dłużej (ustawa o cudzoziemcach, art. 170–172).
+ważności — **3 miesiące**, a dla małoletnich **4 miesiące** (ustawa o cudzoziemcach, art. 170–172).
 
 Domniemanie wystarcza — nie jest wymagany prawomocny wyrok ani nawet formalne postawienie
 zarzutów. To jest istotne, bo osoby w takiej sytuacji często zakładają, że muszą najpierw

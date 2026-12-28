@@ -4,7 +4,7 @@ tytul: Powiadomienie o powierzeniu pracy — obywatele Ukrainy i osoby z ochron�
 ustawa: ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom
 artykuly: [5a]
 organ: powiatowy urząd pracy
-zweryfikowano: 2026-09-22
+zweryfikowano: 2026-12-22
 ryzyko: normalne
 slowa: [powiadomienie, powiadomienie o powierzeniu pracy, praca Ukraińca, zatrudnienie obywatela Ukrainy, pracodawca musi zgłosić, zgłoszenie pracy, 7 dni, employ Ukrainian, notification of work, повідомлення про доручення роботи, працевлаштування українця, роботодавець повідомляє]
 ---
@@ -26,6 +26,10 @@ nie potwierdził tożsamości w gminie do 31 sierpnia 2026 r., ma od 1 września
 i traci ochronę czasową — patrz `ukr-przepisy-przejsciowe`. Powiadomienie jest wtedy
 możliwe tylko, jeśli ta osoba przebywa w Polsce legalnie na innej podstawie. Tego nie
 przesądzaj — skieruj do urzędu pracy albo do pomocy osobistej.
+
+**Ponowne powiadomienie — też w 7 dni** — jest potrzebne, gdy zmienił się rodzaj umowy,
+stanowisko lub rodzaj pracy albo zmniejszono wymiar czasu pracy lub stawkę (ustawa
+o warunkach dopuszczalności powierzania pracy cudzoziemcom, art. 5a ust. 5).
 
 Obowiązek powiadomienia ciąży na **pracodawcy**. Pracownik powinien jednak upewnić się,
 że zostało złożone — to od niego zależy legalność jego pracy.

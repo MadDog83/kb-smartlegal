@@ -1,11 +1,11 @@
 ---
 id: utrata-karty-pobytu
 tytul: Utrata, kradzież lub zniszczenie karty pobytu
-ustawa:
-artykuly: []
+ustawa: ustawa o cudzoziemcach
+artykuly: [230, 232, 241]
 organ: wojewoda
 zrodlo: https://www.gov.pl/web/udsc/nowe-stawki-oplat-za-dokumenty-wydawane-cudzoziemcom
-zweryfikowano: 2026-09-20
+zweryfikowano: 2026-12-22
 ryzyko: normalne
 wyklucza: [utrata-pracy]
 slowa: [zgubiłem kartę pobytu, zgubiona karta, utrata karty, kradzież karty, skradziono kartę, zniszczona karta, duplikat karty, lost residence card, stolen residence card, lost my card, card was stolen, replacement card, загубив карту побуту, втрата карти, вкрадено карту, крадіжка карти, дублікат карти, straciłem kartę pobytu, загубив карту побиту]
@@ -18,12 +18,14 @@ boi się właśnie tego.
 ## Co zrobić, po kolei
 
 1. **Kradzież — zgłoś na policję.** Zaświadczenie o zgłoszeniu urząd zwykle wymaga przy
-   wniosku o kolejną kartę. Przy zwykłym zgubieniu policja nie jest potrzebna.
+   wniosku o kolejną kartę. Część urzędów prosi o zgłoszenie
+   na policji także przy zgubieniu — sprawdź na stronie swojego urzędu.
 2. **Zawiadom wojewodę w ciągu 3 dni** od utraty lub uszkodzenia — na formularzu
-   zgłoszenia utraty, dostępnym w urzędzie wojewódzkim.
+   zgłoszenia utraty, dostępnym w urzędzie wojewódzkim (ustawa o cudzoziemcach, art. 232).
 3. **Odbierz zaświadczenie.** Wydawane bezpłatnie, potwierdza zgłoszenie i jest ważne do
    czasu wydania nowej karty, **nie dłużej niż 2 miesiące**.
-4. **Złóż wniosek o wydanie kolejnej karty** u tego samego wojewody.
+4. **Złóż wniosek o wymianę karty w ciągu 14 dni** od utraty lub uszkodzenia (ustawa
+   o cudzoziemcach, art. 230 ust. 1 i art. 241).
 
 ## Opłaty
 
@@ -40,5 +42,5 @@ wyżej, z ogłoszenia UDSC.
 - Że utrata karty unieważnia zezwolenie na pobyt albo że trzeba składać wniosek o pobyt
   od nowa. Nie trzeba.
 - Że zaświadczenie zastępuje kartę przy przekraczaniu granicy — nie zastępuje.
-- Numerów artykułów. Procedura pochodzi ze stron urzędowych, a nie z potwierdzonego
-  brzmienia ustawy — nie przypisuj jej artykułów „z rozsądku".
+- Że wystarczy samo zgłoszenie. Zaświadczenie działa najwyżej 2 miesiące, a wniosek o wymianę
+  ma własny termin 14 dni.

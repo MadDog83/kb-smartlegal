@@ -6,7 +6,7 @@ artykuly: [65, 74a, 75, 76]
 artykuly_zakazane: [299, 321]
 organ: organ, który wydał odmowę
 zrodlo: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130001650
-zweryfikowano: 2026-10-22
+zweryfikowano: 2026-12-22
 wyklucza: [odwolanie-od-wojewody, odwolanie-od-strazy-granicznej]
 ryzyko: wysokie
 slowa: [odmowa wizy, odmówiono wizy, wiza krajowa, ponowne rozpatrzenie, visa refusal, visa refused, відмова у візі, повторний розгляд]

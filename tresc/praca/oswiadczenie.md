@@ -4,7 +4,7 @@ tytul: Oświadczenie o powierzeniu pracy cudzoziemcowi
 artykuly: []
 organ: starosta (powiatowy urząd pracy)
 zrodlo: https://zielonalinia.gov.pl/od-1-grudnia-2025-r-wazne-zmiany-w-oswiadczeniu-o-powierzeniu-pracy-cudzoziemcowi/
-zweryfikowano: 2026-09-22
+zweryfikowano: 2026-12-22
 ryzyko: normalne
 slowa: [oświadczenie o powierzeniu pracy, oświadczenie o powierzeniu wykonywania pracy, oświadczenie, 24 miesiące, Białoruś, Mołdawia, Armenia, Gruzja, declaration of entrusting work, work declaration, освядчення, заява про доручення роботи, Білорусь, Молдова, Вірменія, Грузія]
 ---

@@ -4,7 +4,7 @@ tytul: Ubezpieczenie zdrowotne we wniosku o kartę pobytu
 ustawa: ustawa o cudzoziemcach
 artykuly: [114]
 organ: wojewoda
-zweryfikowano: 2026-09-22
+zweryfikowano: 2026-12-22
 ryzyko: normalne
 slowa: [ubezpieczenie zdrowotne, ubezpieczenie, polisa, NFZ, ZUS, prywatne ubezpieczenie, czy muszę mieć ubezpieczenie, NNW, health insurance, insurance for residence card, медичне страхування, страховка, страхування, поліс]
 ---
@@ -25,8 +25,8 @@ Urzędy przyjmują m.in.:
 - zgłoszenie do ubezpieczenia w ZUS z dowodem opłacania składek;
 - umowa o dobrowolne ubezpieczenie w NFZ z dowodem opłacania składek;
 - **polisa prywatna**, która obejmuje **koszty leczenia na terytorium Polski** —
-  ubezpieczenie **tylko od następstw nieszczęśliwych wypadków (NNW) nie wystarcza**;
-- dokumenty zagranicznej instytucji ubezpieczeniowej, jeżeli dotyczy (z tłumaczeniem
-  przysięgłym).
+  ubezpieczenie **tylko od następstw nieszczęśliwych wypadków (NNW) nie wystarcza**.
+
+Dołącz dowód opłacenia polisy i pilnuj, żeby była ważna także w dniu wydania decyzji.
 
 Minimalnej sumy ubezpieczenia ani cen polis tu nie ma — nie podawaj ich z pamięci.
